@@ -1,21 +1,9 @@
 {
-  "last_updated": "2026-12-30T08:00:53.949293",
+  "last_updated": "2026-12-30T12:00:51.651593",
   "alert_name": "New York Rare Bird Alert",
   "alert_url": "https://ebird.org/alert/summary?sid=SN35466",
   "total_sightings": 1000,
   "sightings": [
-    {
-      "species": "Ross's Goose",
-      "scientific_name": "Anser rossii",
-      "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 27, 2026 08:31",
-      "checklist_url": "https://ebird.org/checklist/S420179705",
-      "location": "1060 New York 34B, King Ferry, New York, US (42.67, -76.619), Cayuga, New York, United States",
-      "latitude": 42.6695422,
-      "longitude": -76.6193588,
-      "observer": "Bronson Wistuk"
-    },
     {
       "species": "Ross's Goose",
       "scientific_name": "Anser rossii",
@@ -27,6 +15,18 @@
       "latitude": 42.6695422,
       "longitude": -76.6193588,
       "observer": "Anonymous eBirder"
+    },
+    {
+      "species": "Ross's Goose",
+      "scientific_name": "Anser rossii",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 08:31",
+      "checklist_url": "https://ebird.org/checklist/S420179705",
+      "location": "1060 New York 34B, King Ferry, New York, US (42.67, -76.619), Cayuga, New York, United States",
+      "latitude": 42.6695422,
+      "longitude": -76.6193588,
+      "observer": "Bronson Wistuk"
     },
     {
       "species": "Greater White-fronted Goose",
@@ -82,11 +82,11 @@
       "count": "3",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 14:57",
-      "checklist_url": "https://ebird.org/checklist/S420348711",
+      "checklist_url": "https://ebird.org/checklist/S420348708",
       "location": "Montezuma NWR--East Rd., Seneca, New York, United States",
       "latitude": 43.009646,
       "longitude": -76.7582003,
-      "observer": "Kevin McGowan"
+      "observer": "Jay McGowan"
     },
     {
       "species": "Greater White-fronted Goose",
@@ -94,11 +94,11 @@
       "count": "3",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 14:57",
-      "checklist_url": "https://ebird.org/checklist/S420348708",
+      "checklist_url": "https://ebird.org/checklist/S420348711",
       "location": "Montezuma NWR--East Rd., Seneca, New York, United States",
       "latitude": 43.009646,
       "longitude": -76.7582003,
-      "observer": "Jay McGowan"
+      "observer": "Kevin McGowan"
     },
     {
       "species": "Greater White-fronted Goose",
@@ -332,19 +332,7 @@
       "species": "Cackling Goose",
       "scientific_name": "Branta hutchinsii",
       "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 11:53",
-      "checklist_url": "https://ebird.org/checklist/S420933480",
-      "location": "Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",
-      "latitude": 40.5848762,
-      "longitude": -73.9945752,
-      "observer": "Casey Ferio"
-    },
-    {
-      "species": "Cackling Goose",
-      "scientific_name": "Branta hutchinsii",
-      "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:53",
       "checklist_url": "https://ebird.org/checklist/S420933482",
       "location": "Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",
@@ -356,7 +344,19 @@
       "species": "Cackling Goose",
       "scientific_name": "Branta hutchinsii",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 11:53",
+      "checklist_url": "https://ebird.org/checklist/S420933480",
+      "location": "Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",
+      "latitude": 40.5848762,
+      "longitude": -73.9945752,
+      "observer": "Casey Ferio"
+    },
+    {
+      "species": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
+      "count": "1",
+      "status": "CONFIRMED",
       "date": "Dec 28, 2026 11:16",
       "checklist_url": "https://ebird.org/checklist/S420667603",
       "location": "Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",
@@ -439,6 +439,18 @@
     {
       "species": "Cackling Goose",
       "scientific_name": "Branta hutchinsii",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 08:45",
+      "checklist_url": "https://ebird.org/checklist/S420401406",
+      "location": "Hedges Lake, Washington, New York, United States",
+      "latitude": 43.1073837,
+      "longitude": -73.3833672,
+      "observer": "Brian McKay"
+    },
+    {
+      "species": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
       "count": "4",
       "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 13:53",
@@ -463,6 +475,18 @@
     {
       "species": "Cackling Goose",
       "scientific_name": "Branta hutchinsii",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 08:39",
+      "checklist_url": "https://ebird.org/checklist/S419825672",
+      "location": "New Creek Watershed, Olympia Blvd. bridge & marsh, Richmond, New York, United States",
+      "latitude": 40.5782158,
+      "longitude": -74.088079,
+      "observer": "John Gavrity"
+    },
+    {
+      "species": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
       "count": "3",
       "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 13:58",
@@ -471,42 +495,6 @@
       "latitude": 40.9004069,
       "longitude": -73.2310757,
       "observer": "Kevin W"
-    },
-    {
-      "species": "Cackling Goose",
-      "scientific_name": "Branta hutchinsii",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 14:19",
-      "checklist_url": "https://ebird.org/checklist/S420023046",
-      "location": "Oneida Lake at Oneida Creek, Oneida, New York, United States",
-      "latitude": 43.1659026,
-      "longitude": -75.7396389,
-      "observer": "Todd Brown"
-    },
-    {
-      "species": "Cackling Goose",
-      "scientific_name": "Branta hutchinsii",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 14:19",
-      "checklist_url": "https://ebird.org/checklist/S419924318",
-      "location": "Oneida Lake at Oneida Creek, Oneida, New York, United States",
-      "latitude": 43.1659026,
-      "longitude": -75.7396389,
-      "observer": "Javante Brill-Rollins"
-    },
-    {
-      "species": "Cackling Goose",
-      "scientific_name": "Branta hutchinsii",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 14:19",
-      "checklist_url": "https://ebird.org/checklist/S420005338",
-      "location": "Oneida Lake at Oneida Creek, Oneida, New York, United States",
-      "latitude": 43.1659026,
-      "longitude": -75.7396389,
-      "observer": "Dylan Brown"
     },
     {
       "species": "Cackling Goose",
@@ -526,6 +514,42 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:19",
+      "checklist_url": "https://ebird.org/checklist/S420023046",
+      "location": "Oneida Lake at Oneida Creek, Oneida, New York, United States",
+      "latitude": 43.1659026,
+      "longitude": -75.7396389,
+      "observer": "Todd Brown"
+    },
+    {
+      "species": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:19",
+      "checklist_url": "https://ebird.org/checklist/S420005338",
+      "location": "Oneida Lake at Oneida Creek, Oneida, New York, United States",
+      "latitude": 43.1659026,
+      "longitude": -75.7396389,
+      "observer": "Dylan Brown"
+    },
+    {
+      "species": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:19",
+      "checklist_url": "https://ebird.org/checklist/S419924318",
+      "location": "Oneida Lake at Oneida Creek, Oneida, New York, United States",
+      "latitude": 43.1659026,
+      "longitude": -75.7396389,
+      "observer": "Javante Brill-Rollins"
+    },
+    {
+      "species": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:19",
       "checklist_url": "https://ebird.org/checklist/S419924315",
       "location": "Oneida Lake at Oneida Creek, Oneida, New York, United States",
       "latitude": 43.1659026,
@@ -533,16 +557,28 @@
       "observer": "Matthew Voelker"
     },
     {
-      "species": "Cackling Goose (Richardson's)",
-      "scientific_name": "Branta hutchinsii hutchinsii",
+      "species": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
       "count": "2",
-      "status": "UNCONFIRMED",
-      "date": "Dec 27, 2026 11:41",
-      "checklist_url": "https://ebird.org/checklist/S420274207",
-      "location": "Sulphur Spring Road, Franklin, New York, United States",
-      "latitude": 44.9886859,
-      "longitude": -74.364223,
-      "observer": "Nicolas Main"
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 08:04",
+      "checklist_url": "https://ebird.org/checklist/S419940372",
+      "location": "Riverside Around Saint Johnsville Bridge (42.995, -74.679), Montgomery, New York, United States",
+      "latitude": 42.9948195,
+      "longitude": -74.6792483,
+      "observer": "Jo Ann Salo"
+    },
+    {
+      "species": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
+      "count": "2",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 08:04",
+      "checklist_url": "https://ebird.org/checklist/S419940371",
+      "location": "Riverside Around Saint Johnsville Bridge (42.995, -74.679), Montgomery, New York, United States",
+      "latitude": 42.9948195,
+      "longitude": -74.6792483,
+      "observer": "Thomas Salo"
     },
     {
       "species": "Cackling Goose (Richardson's)",
@@ -555,6 +591,18 @@
       "latitude": 44.9886859,
       "longitude": -74.364223,
       "observer": "James Leone"
+    },
+    {
+      "species": "Cackling Goose (Richardson's)",
+      "scientific_name": "Branta hutchinsii hutchinsii",
+      "count": "2",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 11:41",
+      "checklist_url": "https://ebird.org/checklist/S420274207",
+      "location": "Sulphur Spring Road, Franklin, New York, United States",
+      "latitude": 44.9886859,
+      "longitude": -74.364223,
+      "observer": "Nicolas Main"
     },
     {
       "species": "Cackling Goose",
@@ -754,11 +802,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 10:22",
-      "checklist_url": "https://ebird.org/checklist/S420002320",
+      "checklist_url": "https://ebird.org/checklist/S419859213",
       "location": "Lake Neatahwanta, Oswego, New York, United States",
       "latitude": 43.3104486,
       "longitude": -76.4293963,
-      "observer": "Lynne McCawley"
+      "observer": "Mary Harkola"
     },
     {
       "species": "Northern Shoveler",
@@ -778,11 +826,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 10:22",
-      "checklist_url": "https://ebird.org/checklist/S419859213",
+      "checklist_url": "https://ebird.org/checklist/S420002320",
       "location": "Lake Neatahwanta, Oswego, New York, United States",
       "latitude": 43.3104486,
       "longitude": -76.4293963,
-      "observer": "Mary Harkola"
+      "observer": "Lynne McCawley"
     },
     {
       "species": "Northern Shoveler",
@@ -824,7 +872,7 @@
       "species": "Eurasian Wigeon",
       "scientific_name": "Mareca penelope",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:30",
       "checklist_url": "https://ebird.org/checklist/S421026441",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
@@ -872,7 +920,7 @@
       "species": "Eurasian Wigeon",
       "scientific_name": "Mareca penelope",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:30",
       "checklist_url": "https://ebird.org/checklist/S421059869",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
@@ -920,7 +968,7 @@
       "species": "Eurasian Wigeon",
       "scientific_name": "Mareca penelope",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 10:59",
       "checklist_url": "https://ebird.org/checklist/S421024489",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
@@ -956,7 +1004,7 @@
       "species": "Eurasian Wigeon",
       "scientific_name": "Mareca penelope",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 08:38",
       "checklist_url": "https://ebird.org/checklist/S421029826",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
@@ -1030,6 +1078,18 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 12:36",
+      "checklist_url": "https://ebird.org/checklist/S419907802",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "Justin Hamlin"
+    },
+    {
+      "species": "Eurasian Wigeon",
+      "scientific_name": "Mareca penelope",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 12:36",
       "checklist_url": "https://ebird.org/checklist/S419908064",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
@@ -1041,12 +1101,36 @@
       "scientific_name": "Mareca penelope",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 26, 2026 12:36",
-      "checklist_url": "https://ebird.org/checklist/S419907802",
+      "date": "Dec 26, 2026 11:45",
+      "checklist_url": "https://ebird.org/checklist/S420001408",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
-      "observer": "Justin Hamlin"
+      "observer": "Andy Gershon"
+    },
+    {
+      "species": "Eurasian Wigeon",
+      "scientific_name": "Mareca penelope",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 09:48",
+      "checklist_url": "https://ebird.org/checklist/S419884081",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "Philip Heller"
+    },
+    {
+      "species": "Eurasian Wigeon",
+      "scientific_name": "Mareca penelope",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 10:05",
+      "checklist_url": "https://ebird.org/checklist/S419859544",
+      "location": "East Marion Cemetery, Suffolk, New York, United States",
+      "latitude": 41.126383,
+      "longitude": -72.335131,
+      "observer": "Robert Gerdts"
     },
     {
       "species": "Eurasian Wigeon",
@@ -1071,6 +1155,18 @@
       "latitude": 41.1237717,
       "longitude": -72.3347988,
       "observer": "Steve Biasetti"
+    },
+    {
+      "species": "Eurasian Wigeon",
+      "scientific_name": "Mareca penelope",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 12:11",
+      "checklist_url": "https://ebird.org/checklist/S419894776",
+      "location": "Marion Lake, East Marion, Suffolk, New York, United States",
+      "latitude": 41.1237717,
+      "longitude": -72.3347988,
+      "observer": "Ed Daley"
     },
     {
       "species": "Eurasian Wigeon",
@@ -1174,11 +1270,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:25",
-      "checklist_url": "https://ebird.org/checklist/S420349265",
+      "checklist_url": "https://ebird.org/checklist/S420291056",
       "location": "Van Cortlandt Park--Southwest Zone, Bronx, New York, United States",
       "latitude": 40.8941483,
       "longitude": -73.8929476,
-      "observer": "Julia Li"
+      "observer": "Samantha Cassetta"
     },
     {
       "species": "Northern Pintail",
@@ -1186,11 +1282,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:25",
-      "checklist_url": "https://ebird.org/checklist/S420291056",
+      "checklist_url": "https://ebird.org/checklist/S420349265",
       "location": "Van Cortlandt Park--Southwest Zone, Bronx, New York, United States",
       "latitude": 40.8941483,
       "longitude": -73.8929476,
-      "observer": "Samantha Cassetta"
+      "observer": "Julia Li"
     },
     {
       "species": "Northern Pintail",
@@ -1318,11 +1414,11 @@
       "count": "30",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 11:50",
-      "checklist_url": "https://ebird.org/checklist/S420286932",
+      "checklist_url": "https://ebird.org/checklist/S420286929",
       "location": "Brighton Beach, Kings, New York, United States",
       "latitude": 40.5739291,
       "longitude": -73.9617889,
-      "observer": "Adam Caswell"
+      "observer": "Stephan Nance"
     },
     {
       "species": "Common Eider",
@@ -1330,11 +1426,11 @@
       "count": "30",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 11:50",
-      "checklist_url": "https://ebird.org/checklist/S420286929",
+      "checklist_url": "https://ebird.org/checklist/S420286932",
       "location": "Brighton Beach, Kings, New York, United States",
       "latitude": 40.5739291,
       "longitude": -73.9617889,
-      "observer": "Stephan Nance"
+      "observer": "Adam Caswell"
     },
     {
       "species": "Common Eider",
@@ -1354,11 +1450,11 @@
       "count": "2",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 13:24",
-      "checklist_url": "https://ebird.org/checklist/S420956212",
+      "checklist_url": "https://ebird.org/checklist/S420987281",
       "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
       "latitude": 40.5719793,
       "longitude": -73.9778996,
-      "observer": "Joshua Multer"
+      "observer": "Alicia Multer"
     },
     {
       "species": "Common Eider",
@@ -1366,11 +1462,11 @@
       "count": "2",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 13:24",
-      "checklist_url": "https://ebird.org/checklist/S420987281",
+      "checklist_url": "https://ebird.org/checklist/S420956212",
       "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
       "latitude": 40.5719793,
       "longitude": -73.9778996,
-      "observer": "Alicia Multer"
+      "observer": "Joshua Multer"
     },
     {
       "species": "Common Eider",
@@ -1390,11 +1486,11 @@
       "count": "25",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:28",
-      "checklist_url": "https://ebird.org/checklist/S420936584",
+      "checklist_url": "https://ebird.org/checklist/S420936581",
       "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
       "latitude": 40.5719793,
       "longitude": -73.9778996,
-      "observer": "Ant Taboada"
+      "observer": "Casey Ferio"
     },
     {
       "species": "Common Eider (Dresser's)",
@@ -1402,11 +1498,11 @@
       "count": "25",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:28",
-      "checklist_url": "https://ebird.org/checklist/S420936581",
+      "checklist_url": "https://ebird.org/checklist/S420936584",
       "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
       "latitude": 40.5719793,
       "longitude": -73.9778996,
-      "observer": "Casey Ferio"
+      "observer": "Ant Taboada"
     },
     {
       "species": "Common Eider",
@@ -1426,11 +1522,11 @@
       "count": "30",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 10:27",
-      "checklist_url": "https://ebird.org/checklist/S420285622",
+      "checklist_url": "https://ebird.org/checklist/S420285634",
       "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
       "latitude": 40.5719793,
       "longitude": -73.9778996,
-      "observer": "Stephan Nance"
+      "observer": "Adam Caswell"
     },
     {
       "species": "Common Eider",
@@ -1438,11 +1534,11 @@
       "count": "30",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 10:27",
-      "checklist_url": "https://ebird.org/checklist/S420285634",
+      "checklist_url": "https://ebird.org/checklist/S420285622",
       "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
       "latitude": 40.5719793,
       "longitude": -73.9778996,
-      "observer": "Adam Caswell"
+      "observer": "Stephan Nance"
     },
     {
       "species": "Common Eider",
@@ -1474,11 +1570,11 @@
       "count": "25",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 11:04",
-      "checklist_url": "https://ebird.org/checklist/S419922631",
+      "checklist_url": "https://ebird.org/checklist/S419922628",
       "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
       "latitude": 40.5719793,
       "longitude": -73.9778996,
-      "observer": "MCHL ____"
+      "observer": "chel sea"
     },
     {
       "species": "Common Eider",
@@ -1486,11 +1582,11 @@
       "count": "25",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 11:04",
-      "checklist_url": "https://ebird.org/checklist/S419922628",
+      "checklist_url": "https://ebird.org/checklist/S419922631",
       "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
       "latitude": 40.5719793,
       "longitude": -73.9778996,
-      "observer": "chel sea"
+      "observer": "MCHL ____"
     },
     {
       "species": "Common Eider",
@@ -1613,270 +1709,6 @@
       "observer": "Reece Redeye-Desposito"
     },
     {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "2",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 09:34",
-      "checklist_url": "https://ebird.org/checklist/S420908139",
-      "location": "Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",
-      "latitude": 40.5848762,
-      "longitude": -73.9945752,
-      "observer": "Tom Preston"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "2",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 08:22",
-      "checklist_url": "https://ebird.org/checklist/S419845065",
-      "location": "Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",
-      "latitude": 40.5848762,
-      "longitude": -73.9945752,
-      "observer": "Sameer Ajmani"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "4",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 13:24",
-      "checklist_url": "https://ebird.org/checklist/S420987281",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Alicia Multer"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "4",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 13:24",
-      "checklist_url": "https://ebird.org/checklist/S420956212",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Joshua Multer"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:45",
-      "checklist_url": "https://ebird.org/checklist/S420962594",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Laurel George"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "10",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:28",
-      "checklist_url": "https://ebird.org/checklist/S420936584",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Ant Taboada"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "10",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:28",
-      "checklist_url": "https://ebird.org/checklist/S420936581",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Casey Ferio"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "10",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:45",
-      "checklist_url": "https://ebird.org/checklist/S420958663",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Jeanne Cimorelli"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "5",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 10:27",
-      "checklist_url": "https://ebird.org/checklist/S420285634",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Adam Caswell"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "5",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 10:27",
-      "checklist_url": "https://ebird.org/checklist/S420285622",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Stephan Nance"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "15",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 09:52",
-      "checklist_url": "https://ebird.org/checklist/S420311707",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Jorge V"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 09:50",
-      "checklist_url": "https://ebird.org/checklist/S420294257",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Kelly Chang"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "30",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 11:04",
-      "checklist_url": "https://ebird.org/checklist/S419922631",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "MCHL ____"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "30",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 11:04",
-      "checklist_url": "https://ebird.org/checklist/S419922628",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "chel sea"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "8",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 12:52",
-      "checklist_url": "https://ebird.org/checklist/S419955279",
-      "location": "Coney Island Beach--35th St. Overlook, Kings, New York, United States",
-      "latitude": 40.5717813,
-      "longitude": -74.0006958,
-      "observer": "Carl Biers"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "3",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 09:00",
-      "checklist_url": "https://ebird.org/checklist/S420332729",
-      "location": "Coney Island Pier, Kings, New York, United States",
-      "latitude": 40.5696241,
-      "longitude": -73.9833203,
-      "observer": "Al Duvall"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "2",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 13:00",
-      "checklist_url": "https://ebird.org/checklist/S420031217",
-      "location": "Coney Island Pier, Kings, New York, United States",
-      "latitude": 40.5696241,
-      "longitude": -73.9833203,
-      "observer": "Ming P."
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 14:57",
-      "checklist_url": "https://ebird.org/checklist/S420404995",
-      "location": "Floyd Bennett Field, Kings, New York, United States",
-      "latitude": 40.5923453,
-      "longitude": -73.8914328,
-      "observer": "Peter Paul"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 16:05",
-      "checklist_url": "https://ebird.org/checklist/S420974619",
-      "location": "Gravesend Bay, middle parking lot, Kings, New York, United States",
-      "latitude": 40.6040297,
-      "longitude": -74.0243731,
-      "observer": "Moishie Hersko"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "2",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 14:57",
-      "checklist_url": "https://ebird.org/checklist/S420355098",
-      "location": "Gravesend Bay, middle parking lot, Kings, New York, United States",
-      "latitude": 40.6040297,
-      "longitude": -74.0243731,
-      "observer": "Maddy P"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "10",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 13:09",
-      "checklist_url": "https://ebird.org/checklist/S420461391",
-      "location": "Plumb Beach, Kings, New York, United States",
-      "latitude": 40.5823284,
-      "longitude": -73.9153746,
-      "observer": "Peter Paul"
-    },
-    {
-      "species": "Surf Scoter",
-      "scientific_name": "Melanitta perspicillata",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 11:31",
-      "checklist_url": "https://ebird.org/checklist/S420248701",
-      "location": "Plumb Beach, Kings, New York, United States",
-      "latitude": 40.5823284,
-      "longitude": -73.9153746,
-      "observer": "David Harrison"
-    },
-    {
       "species": "White-winged Scoter",
       "scientific_name": "Melanitta deglandi",
       "count": "1",
@@ -1891,80 +1723,8 @@
     {
       "species": "White-winged Scoter",
       "scientific_name": "Melanitta deglandi",
-      "count": "5",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:28",
-      "checklist_url": "https://ebird.org/checklist/S420936581",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Casey Ferio"
-    },
-    {
-      "species": "White-winged Scoter",
-      "scientific_name": "Melanitta deglandi",
-      "count": "5",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:28",
-      "checklist_url": "https://ebird.org/checklist/S420936584",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Ant Taboada"
-    },
-    {
-      "species": "White-winged Scoter",
-      "scientific_name": "Melanitta deglandi",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:45",
-      "checklist_url": "https://ebird.org/checklist/S420958663",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Jeanne Cimorelli"
-    },
-    {
-      "species": "White-winged Scoter",
-      "scientific_name": "Melanitta deglandi",
-      "count": "3",
-      "status": "CONFIRMED",
-      "date": "Dec 23, 2026 09:20",
-      "checklist_url": "https://ebird.org/checklist/S419125671",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Christopher Meglino"
-    },
-    {
-      "species": "White-winged Scoter",
-      "scientific_name": "Melanitta deglandi",
-      "count": "3",
-      "status": "CONFIRMED",
-      "date": "Dec 23, 2026 09:20",
-      "checklist_url": "https://ebird.org/checklist/S419125670",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "bat mclellan"
-    },
-    {
-      "species": "White-winged Scoter",
-      "scientific_name": "Melanitta deglandi",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 23, 2026 09:15",
-      "checklist_url": "https://ebird.org/checklist/S419150190",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Pete Brush"
-    },
-    {
-      "species": "White-winged Scoter",
-      "scientific_name": "Melanitta deglandi",
-      "count": "1",
-      "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 07:16",
       "checklist_url": "https://ebird.org/checklist/S420175061",
       "location": "Pelham Bay Park--Orchard Beach & parking lot, Bronx, New York, United States",
@@ -1976,19 +1736,7 @@
       "species": "White-winged Scoter",
       "scientific_name": "Melanitta deglandi",
       "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 27, 2026 07:16",
-      "checklist_url": "https://ebird.org/checklist/S420331420",
-      "location": "Pelham Bay Park--Orchard Beach & parking lot, Bronx, New York, United States",
-      "latitude": 40.8661259,
-      "longitude": -73.794305,
-      "observer": "Stephen Ogunbiyi"
-    },
-    {
-      "species": "White-winged Scoter",
-      "scientific_name": "Melanitta deglandi",
-      "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:16",
       "checklist_url": "https://ebird.org/checklist/S420347768",
       "location": "Pelham Bay Park--Orchard Beach & parking lot, Bronx, New York, United States",
@@ -2001,12 +1749,12 @@
       "scientific_name": "Melanitta deglandi",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 27, 2026 09:17",
-      "checklist_url": "https://ebird.org/checklist/S420679472",
-      "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
-      "latitude": 40.8715659,
-      "longitude": -73.7853384,
-      "observer": "Ryan Mandelbaum"
+      "date": "Dec 27, 2026 07:16",
+      "checklist_url": "https://ebird.org/checklist/S420331420",
+      "location": "Pelham Bay Park--Orchard Beach & parking lot, Bronx, New York, United States",
+      "latitude": 40.8661259,
+      "longitude": -73.794305,
+      "observer": "Stephen Ogunbiyi"
     },
     {
       "species": "White-winged Scoter",
@@ -2035,6 +1783,18 @@
     {
       "species": "White-winged Scoter",
       "scientific_name": "Melanitta deglandi",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 09:17",
+      "checklist_url": "https://ebird.org/checklist/S420679472",
+      "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
+      "latitude": 40.8715659,
+      "longitude": -73.7853384,
+      "observer": "Ryan Mandelbaum"
+    },
+    {
+      "species": "White-winged Scoter",
+      "scientific_name": "Melanitta deglandi",
       "count": "2",
       "status": "UNCONFIRMED",
       "date": "Dec 26, 2026 14:08",
@@ -2045,304 +1805,76 @@
       "observer": "\ud83e\udd89Richard Aracil\ud83e\udd85"
     },
     {
-      "species": "White-winged Scoter",
-      "scientific_name": "Melanitta deglandi",
+      "species": "Black Scoter",
+      "scientific_name": "Melanitta americana",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 15:25",
+      "checklist_url": "https://ebird.org/checklist/S419975149",
+      "location": "Glenn H. Curtiss Park bridge/trail, Hammondsport, Steuben, New York, United States",
+      "latitude": 42.4061489,
+      "longitude": -77.2187072,
+      "observer": "Matt Kauffman"
+    },
+    {
+      "species": "Black Scoter",
+      "scientific_name": "Melanitta americana",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 15:37",
+      "checklist_url": "https://ebird.org/checklist/S420395113",
+      "location": "Keuka Lake, Champlin Beach, Steuben, New York, United States",
+      "latitude": 42.4022754,
+      "longitude": -77.2142529,
+      "observer": "Jeremy Collison"
+    },
+    {
+      "species": "Black Scoter",
+      "scientific_name": "Melanitta americana",
       "count": "4",
-      "status": "CONFIRMED",
-      "date": "Dec 25, 2026 09:21",
-      "checklist_url": "https://ebird.org/checklist/S419626731",
-      "location": "Plumb Beach, Kings, New York, United States",
-      "latitude": 40.5823284,
-      "longitude": -73.9153746,
-      "observer": "MH McFerren"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 14:50",
-      "checklist_url": "https://ebird.org/checklist/S420960044",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Moishie Hersko"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 14:34",
-      "checklist_url": "https://ebird.org/checklist/S421007256",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "D K"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 14:34",
-      "checklist_url": "https://ebird.org/checklist/S421007257",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Joe Weisbord"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 14:24",
-      "checklist_url": "https://ebird.org/checklist/S420977663",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Joe Trezza"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
       "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 13:59",
-      "checklist_url": "https://ebird.org/checklist/S420953246",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Gabriel Sehringer"
+      "date": "Dec 25, 2026 15:08",
+      "checklist_url": "https://ebird.org/checklist/S419676337",
+      "location": "Piermont Pier, Rockland, New York, United States",
+      "latitude": 41.04254,
+      "longitude": -73.90091,
+      "observer": "Sarah Calzada"
     },
     {
       "species": "Black Scoter",
       "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 13:26",
-      "checklist_url": "https://ebird.org/checklist/S420999093",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Tzvi Deutsch"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 13:07",
-      "checklist_url": "https://ebird.org/checklist/S420950068",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Jay Gershkowitz"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:47",
-      "checklist_url": "https://ebird.org/checklist/S420926882",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "HY Kim"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:02",
-      "checklist_url": "https://ebird.org/checklist/S420921810",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Sara Stokes"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:31",
-      "checklist_url": "https://ebird.org/checklist/S420914559",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "John Huggard"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:28",
-      "checklist_url": "https://ebird.org/checklist/S421014690",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Marleny Rafferty"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "1",
+      "count": "4",
       "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 11:10",
-      "checklist_url": "https://ebird.org/checklist/S420966269",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Julius Marinov"
+      "date": "Dec 25, 2026 15:08",
+      "checklist_url": "https://ebird.org/checklist/S419676336",
+      "location": "Piermont Pier, Rockland, New York, United States",
+      "latitude": 41.04254,
+      "longitude": -73.90091,
+      "observer": "Martin Cain"
     },
     {
       "species": "Black Scoter",
       "scientific_name": "Melanitta americana",
-      "count": "1",
+      "count": "4",
       "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 10:59",
-      "checklist_url": "https://ebird.org/checklist/S421024489",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Jennifer Kalb"
+      "date": "Dec 25, 2026 15:08",
+      "checklist_url": "https://ebird.org/checklist/S419676340",
+      "location": "Piermont Pier, Rockland, New York, United States",
+      "latitude": 41.04254,
+      "longitude": -73.90091,
+      "observer": "Lydia Cain"
     },
     {
       "species": "Black Scoter",
       "scientific_name": "Melanitta americana",
-      "count": "9",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:35",
-      "checklist_url": "https://ebird.org/checklist/S420934407",
-      "location": "Ceasar's Bay Bazaar, Kings, New York, United States",
-      "latitude": 40.5942621,
-      "longitude": -74.0017768,
-      "observer": "Casey Ferio"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "9",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:35",
-      "checklist_url": "https://ebird.org/checklist/S420934414",
-      "location": "Ceasar's Bay Bazaar, Kings, New York, United States",
-      "latitude": 40.5942621,
-      "longitude": -74.0017768,
-      "observer": "Ant Taboada"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "3",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 13:24",
-      "checklist_url": "https://ebird.org/checklist/S420956212",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Joshua Multer"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "3",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 13:24",
-      "checklist_url": "https://ebird.org/checklist/S420987281",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Alicia Multer"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "30",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:45",
-      "checklist_url": "https://ebird.org/checklist/S420962594",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Laurel George"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "100",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:28",
-      "checklist_url": "https://ebird.org/checklist/S420936581",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Casey Ferio"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "100",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 12:28",
-      "checklist_url": "https://ebird.org/checklist/S420936584",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Ant Taboada"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "50",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:45",
-      "checklist_url": "https://ebird.org/checklist/S420958663",
-      "location": "Coney Island Beach & Boardwalk, Kings, New York, United States",
-      "latitude": 40.5719793,
-      "longitude": -73.9778996,
-      "observer": "Jeanne Cimorelli"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "5",
+      "count": "4",
       "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 12:03",
-      "checklist_url": "https://ebird.org/checklist/S420906185",
-      "location": "Coney Island Pier, Kings, New York, United States",
-      "latitude": 40.5696241,
-      "longitude": -73.9833203,
-      "observer": "Doug McNamara"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "150",
-      "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:20",
-      "checklist_url": "https://ebird.org/checklist/S420911204",
-      "location": "Plumb Beach, Kings, New York, United States",
-      "latitude": 40.5823284,
-      "longitude": -73.9153746,
-      "observer": "Peter Paul"
-    },
-    {
-      "species": "Black Scoter",
-      "scientific_name": "Melanitta americana",
-      "count": "150",
-      "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 15:32",
-      "checklist_url": "https://ebird.org/checklist/S421024860",
-      "location": "Plumb Beach--West, Kings, New York, United States",
-      "latitude": 40.5830444,
-      "longitude": -73.93058,
-      "observer": "Yosef Yitzchok Schusterman"
+      "date": "Dec 25, 2026 15:08",
+      "checklist_url": "https://ebird.org/checklist/S419676339",
+      "location": "Piermont Pier, Rockland, New York, United States",
+      "latitude": 41.04254,
+      "longitude": -73.90091,
+      "observer": "Lucas Cain"
     },
     {
       "species": "Common Goldeneye",
@@ -2566,11 +2098,11 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 29, 2026 15:45",
-      "checklist_url": "https://ebird.org/checklist/S421026236",
+      "checklist_url": "https://ebird.org/checklist/S420971990",
       "location": "Central Park--Jacqueline Kennedy Onassis Reservoir, New York, New York, United States",
       "latitude": 40.786003,
       "longitude": -73.96196,
-      "observer": "D. J. Nyochio"
+      "observer": "Peter  Dy-Liacco"
     },
     {
       "species": "Common Merganser",
@@ -2578,11 +2110,11 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 29, 2026 15:45",
-      "checklist_url": "https://ebird.org/checklist/S420971990",
+      "checklist_url": "https://ebird.org/checklist/S421026236",
       "location": "Central Park--Jacqueline Kennedy Onassis Reservoir, New York, New York, United States",
       "latitude": 40.786003,
       "longitude": -73.96196,
-      "observer": "Peter  Dy-Liacco"
+      "observer": "D. J. Nyochio"
     },
     {
       "species": "Common Merganser",
@@ -2722,11 +2254,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 25, 2026 09:00",
-      "checklist_url": "https://ebird.org/checklist/S420719457",
+      "checklist_url": "https://ebird.org/checklist/S419570947",
       "location": "The Battery, Manhattan, New York, New York, United States",
       "latitude": 40.7035452,
       "longitude": -74.0159751,
-      "observer": "Peter Zhang"
+      "observer": "Riley Ren"
     },
     {
       "species": "Wild Turkey",
@@ -2734,11 +2266,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 25, 2026 09:00",
-      "checklist_url": "https://ebird.org/checklist/S419570947",
+      "checklist_url": "https://ebird.org/checklist/S420719457",
       "location": "The Battery, Manhattan, New York, New York, United States",
       "latitude": 40.7035452,
       "longitude": -74.0159751,
-      "observer": "Riley Ren"
+      "observer": "Peter Zhang"
     },
     {
       "species": "Wild Turkey",
@@ -2890,11 +2422,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 28, 2026 14:33",
-      "checklist_url": "https://ebird.org/checklist/S420687778",
+      "checklist_url": "https://ebird.org/checklist/S420687777",
       "location": "Corlears Hook Park, New York, New York, United States",
       "latitude": 40.711874,
       "longitude": -73.979728,
-      "observer": "Jocelyn Pyne"
+      "observer": "Bryce Shannon"
     },
     {
       "species": "Rufous Hummingbird",
@@ -2902,11 +2434,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 28, 2026 14:33",
-      "checklist_url": "https://ebird.org/checklist/S420687777",
+      "checklist_url": "https://ebird.org/checklist/S420687778",
       "location": "Corlears Hook Park, New York, New York, United States",
       "latitude": 40.711874,
       "longitude": -73.979728,
-      "observer": "Bryce Shannon"
+      "observer": "Jocelyn Pyne"
     },
     {
       "species": "Rufous Hummingbird",
@@ -3033,6 +2565,54 @@
       "scientific_name": "Selasphorus rufus",
       "count": "1",
       "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:16",
+      "checklist_url": "https://ebird.org/checklist/S419933100",
+      "location": "Corlears Hook Park, New York, New York, United States",
+      "latitude": 40.711874,
+      "longitude": -73.979728,
+      "observer": "Anonymous eBirder"
+    },
+    {
+      "species": "Rufous Hummingbird",
+      "scientific_name": "Selasphorus rufus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 13:50",
+      "checklist_url": "https://ebird.org/checklist/S419931827",
+      "location": "Corlears Hook Park, New York, New York, United States",
+      "latitude": 40.711874,
+      "longitude": -73.979728,
+      "observer": "Hiromi Karagiannis"
+    },
+    {
+      "species": "Rufous Hummingbird",
+      "scientific_name": "Selasphorus rufus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 13:50",
+      "checklist_url": "https://ebird.org/checklist/S419955639",
+      "location": "Corlears Hook Park, New York, New York, United States",
+      "latitude": 40.711874,
+      "longitude": -73.979728,
+      "observer": "bat mclellan"
+    },
+    {
+      "species": "Rufous Hummingbird",
+      "scientific_name": "Selasphorus rufus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 13:40",
+      "checklist_url": "https://ebird.org/checklist/S419985859",
+      "location": "Corlears Hook Park, New York, New York, United States",
+      "latitude": 40.711874,
+      "longitude": -73.979728,
+      "observer": "Ed Gaillard"
+    },
+    {
+      "species": "Rufous Hummingbird",
+      "scientific_name": "Selasphorus rufus",
+      "count": "1",
+      "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:30",
       "checklist_url": "https://ebird.org/checklist/S420360634",
       "location": "East River Park, Manhattan, New York, New York, United States",
@@ -3070,11 +2650,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 11:37",
-      "checklist_url": "https://ebird.org/checklist/S420264844",
+      "checklist_url": "https://ebird.org/checklist/S420267430",
       "location": "Wave Hill, Bronx, New York, United States",
       "latitude": 40.8978678,
       "longitude": -73.9124419,
-      "observer": "C. Alex Ewing"
+      "observer": "Alex B. Ewing"
     },
     {
       "species": "Rufous Hummingbird",
@@ -3082,11 +2662,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 11:37",
-      "checklist_url": "https://ebird.org/checklist/S420267430",
+      "checklist_url": "https://ebird.org/checklist/S420264844",
       "location": "Wave Hill, Bronx, New York, United States",
       "latitude": 40.8978678,
       "longitude": -73.9124419,
-      "observer": "Alex B. Ewing"
+      "observer": "C. Alex Ewing"
     },
     {
       "species": "Virginia Rail",
@@ -3166,11 +2746,11 @@
       "count": "4",
       "status": "CONFIRMED",
       "date": "Dec 25, 2026 10:48",
-      "checklist_url": "https://ebird.org/checklist/S419589564",
+      "checklist_url": "https://ebird.org/checklist/S419589563",
       "location": "1\u201399 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",
       "latitude": 43.25702,
       "longitude": -76.259934,
-      "observer": "robert fisk"
+      "observer": "Kayla Fisk"
     },
     {
       "species": "Sandhill Crane",
@@ -3178,11 +2758,11 @@
       "count": "4",
       "status": "CONFIRMED",
       "date": "Dec 25, 2026 10:48",
-      "checklist_url": "https://ebird.org/checklist/S419589563",
+      "checklist_url": "https://ebird.org/checklist/S419589564",
       "location": "1\u201399 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",
       "latitude": 43.25702,
       "longitude": -76.259934,
-      "observer": "Kayla Fisk"
+      "observer": "robert fisk"
     },
     {
       "species": "Sandhill Crane",
@@ -3394,18 +2974,6 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 10:12",
-      "checklist_url": "https://ebird.org/checklist/S420402573",
-      "location": "Pelham Bay Park--Hunter Island, Bronx, New York, United States",
-      "latitude": 40.8768877,
-      "longitude": -73.7898123,
-      "observer": "Timothy Graves"
-    },
-    {
-      "species": "Killdeer",
-      "scientific_name": "Charadrius vociferus",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 10:12",
       "checklist_url": "https://ebird.org/checklist/S420331284",
       "location": "Pelham Bay Park--Hunter Island, Bronx, New York, United States",
       "latitude": 40.8768877,
@@ -3423,6 +2991,18 @@
       "latitude": 40.8768877,
       "longitude": -73.7898123,
       "observer": "Ryan Mandelbaum"
+    },
+    {
+      "species": "Killdeer",
+      "scientific_name": "Charadrius vociferus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 10:12",
+      "checklist_url": "https://ebird.org/checklist/S420402573",
+      "location": "Pelham Bay Park--Hunter Island, Bronx, New York, United States",
+      "latitude": 40.8768877,
+      "longitude": -73.7898123,
+      "observer": "Timothy Graves"
     },
     {
       "species": "Killdeer",
@@ -3526,11 +3106,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 13:10",
-      "checklist_url": "https://ebird.org/checklist/S420346789",
+      "checklist_url": "https://ebird.org/checklist/S420310537",
       "location": "Black Rock Canal Park, Erie, New York, United States",
       "latitude": 42.9454907,
       "longitude": -78.9093792,
-      "observer": "Harper Cisely"
+      "observer": "Donald Dixon"
     },
     {
       "species": "Red Phalarope",
@@ -3538,11 +3118,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 13:10",
-      "checklist_url": "https://ebird.org/checklist/S420310537",
+      "checklist_url": "https://ebird.org/checklist/S420346789",
       "location": "Black Rock Canal Park, Erie, New York, United States",
       "latitude": 42.9454907,
       "longitude": -78.9093792,
-      "observer": "Donald Dixon"
+      "observer": "Harper Cisely"
     },
     {
       "species": "Red Phalarope",
@@ -3634,11 +3214,11 @@
       "count": "8",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 09:17",
-      "checklist_url": "https://ebird.org/checklist/S420329383",
+      "checklist_url": "https://ebird.org/checklist/S420679472",
       "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
       "latitude": 40.8715659,
       "longitude": -73.7853384,
-      "observer": "Stephen Ogunbiyi"
+      "observer": "Ryan Mandelbaum"
     },
     {
       "species": "Purple Sandpiper",
@@ -3658,11 +3238,11 @@
       "count": "8",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 09:17",
-      "checklist_url": "https://ebird.org/checklist/S420679472",
+      "checklist_url": "https://ebird.org/checklist/S420329383",
       "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
       "latitude": 40.8715659,
       "longitude": -73.7853384,
-      "observer": "Ryan Mandelbaum"
+      "observer": "Stephen Ogunbiyi"
     },
     {
       "species": "Purple Sandpiper",
@@ -3763,6 +3343,30 @@
     {
       "species": "Razorbill",
       "scientific_name": "Alca torda",
+      "count": "75",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 08:32",
+      "checklist_url": "https://ebird.org/checklist/S420837774",
+      "location": "City Island, Belden Point, Bronx, New York, United States",
+      "latitude": 40.8376243,
+      "longitude": -73.7829097,
+      "observer": "Joseph McManus"
+    },
+    {
+      "species": "Razorbill",
+      "scientific_name": "Alca torda",
+      "count": "75",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 08:32",
+      "checklist_url": "https://ebird.org/checklist/S420873429",
+      "location": "City Island, Belden Point, Bronx, New York, United States",
+      "latitude": 40.8376243,
+      "longitude": -73.7829097,
+      "observer": "Jack Rothman"
+    },
+    {
+      "species": "Razorbill",
+      "scientific_name": "Alca torda",
       "count": "25",
       "status": "UNCONFIRMED",
       "date": "Dec 29, 2026 15:03",
@@ -3778,11 +3382,11 @@
       "count": "32",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 14:03",
-      "checklist_url": "https://ebird.org/checklist/S420991223",
+      "checklist_url": "https://ebird.org/checklist/S420991224",
       "location": "Edith G. Read Wildlife Sanctuary & Rye Playland (incl. Playland Lake), Westchester, New York, United States",
       "latitude": 40.9707879,
       "longitude": -73.6697482,
-      "observer": "Samantha Cassetta"
+      "observer": "Vincent Cassetta"
     },
     {
       "species": "Razorbill",
@@ -3790,11 +3394,11 @@
       "count": "32",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 14:03",
-      "checklist_url": "https://ebird.org/checklist/S420991224",
+      "checklist_url": "https://ebird.org/checklist/S420991223",
       "location": "Edith G. Read Wildlife Sanctuary & Rye Playland (incl. Playland Lake), Westchester, New York, United States",
       "latitude": 40.9707879,
       "longitude": -73.6697482,
-      "observer": "Vincent Cassetta"
+      "observer": "Samantha Cassetta"
     },
     {
       "species": "Razorbill",
@@ -3855,6 +3459,18 @@
       "latitude": 40.9707879,
       "longitude": -73.6697482,
       "observer": "Kevin McGrath"
+    },
+    {
+      "species": "Razorbill",
+      "scientific_name": "Alca torda",
+      "count": "56",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 07:30",
+      "checklist_url": "https://ebird.org/checklist/S420998755",
+      "location": "Edith G. Read Wildlife Sanctuary & Rye Playland (incl. Playland Lake), Westchester, New York, United States",
+      "latitude": 40.9707879,
+      "longitude": -73.6697482,
+      "observer": "Kevin Shen"
     },
     {
       "species": "Razorbill",
@@ -3934,11 +3550,11 @@
       "count": "7",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 09:34",
-      "checklist_url": "https://ebird.org/checklist/S420867362",
+      "checklist_url": "https://ebird.org/checklist/S420874205",
       "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
       "latitude": 40.8715659,
       "longitude": -73.7853384,
-      "observer": "Joseph McManus"
+      "observer": "Jack Rothman"
     },
     {
       "species": "Razorbill",
@@ -3946,11 +3562,11 @@
       "count": "7",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 09:34",
-      "checklist_url": "https://ebird.org/checklist/S420874205",
+      "checklist_url": "https://ebird.org/checklist/S420867362",
       "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
       "latitude": 40.8715659,
       "longitude": -73.7853384,
-      "observer": "Jack Rothman"
+      "observer": "Joseph McManus"
     },
     {
       "species": "Razorbill",
@@ -4174,18 +3790,6 @@
       "count": "2",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 10:56",
-      "checklist_url": "https://ebird.org/checklist/S420228277",
-      "location": "Sodus Bay, Leroy Island Rd., Wayne, New York, United States",
-      "latitude": 43.26242,
-      "longitude": -76.9421,
-      "observer": "Rachel Lodder"
-    },
-    {
-      "species": "Little Gull",
-      "scientific_name": "Hydrocoloeus minutus",
-      "count": "2",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 10:56",
       "checklist_url": "https://ebird.org/checklist/S420398992",
       "location": "Sodus Bay, Leroy Island Rd., Wayne, New York, United States",
       "latitude": 43.26242,
@@ -4195,14 +3799,14 @@
     {
       "species": "Little Gull",
       "scientific_name": "Hydrocoloeus minutus",
-      "count": "1",
+      "count": "2",
       "status": "CONFIRMED",
-      "date": "Dec 27, 2026 09:06",
-      "checklist_url": "https://ebird.org/checklist/S420199339",
-      "location": "Sodus Bay, Old Ridge Rd. Bridge, Wayne, New York, United States",
-      "latitude": 43.2233124,
-      "longitude": -76.9287318,
-      "observer": "Bob McGuire"
+      "date": "Dec 27, 2026 10:56",
+      "checklist_url": "https://ebird.org/checklist/S420228277",
+      "location": "Sodus Bay, Leroy Island Rd., Wayne, New York, United States",
+      "latitude": 43.26242,
+      "longitude": -76.9421,
+      "observer": "Rachel Lodder"
     },
     {
       "species": "Little Gull",
@@ -4215,6 +3819,18 @@
       "latitude": 43.2233124,
       "longitude": -76.9287318,
       "observer": "Rachel Lodder"
+    },
+    {
+      "species": "Little Gull",
+      "scientific_name": "Hydrocoloeus minutus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 09:06",
+      "checklist_url": "https://ebird.org/checklist/S420199339",
+      "location": "Sodus Bay, Old Ridge Rd. Bridge, Wayne, New York, United States",
+      "latitude": 43.2233124,
+      "longitude": -76.9287318,
+      "observer": "Bob McGuire"
     },
     {
       "species": "Little Gull",
@@ -4258,18 +3874,6 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 28, 2026 14:02",
-      "checklist_url": "https://ebird.org/checklist/S420659358",
-      "location": "Randalls Island, New York, New York, United States",
-      "latitude": 40.7887808,
-      "longitude": -73.9219681,
-      "observer": "bat mclellan"
-    },
-    {
-      "species": "Bonaparte's Gull",
-      "scientific_name": "Chroicocephalus philadelphia",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 28, 2026 14:02",
       "checklist_url": "https://ebird.org/checklist/S420701591",
       "location": "Randalls Island, New York, New York, United States",
       "latitude": 40.7887808,
@@ -4281,12 +3885,12 @@
       "scientific_name": "Chroicocephalus philadelphia",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 28, 2026 13:57",
-      "checklist_url": "https://ebird.org/checklist/S420669161",
+      "date": "Dec 28, 2026 14:02",
+      "checklist_url": "https://ebird.org/checklist/S420659358",
       "location": "Randalls Island, New York, New York, United States",
       "latitude": 40.7887808,
       "longitude": -73.9219681,
-      "observer": "Julian Batista"
+      "observer": "bat mclellan"
     },
     {
       "species": "Bonaparte's Gull",
@@ -4311,6 +3915,18 @@
       "latitude": 40.7887808,
       "longitude": -73.9219681,
       "observer": "Ant Taboada"
+    },
+    {
+      "species": "Bonaparte's Gull",
+      "scientific_name": "Chroicocephalus philadelphia",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 28, 2026 13:57",
+      "checklist_url": "https://ebird.org/checklist/S420669161",
+      "location": "Randalls Island, New York, New York, United States",
+      "latitude": 40.7887808,
+      "longitude": -73.9219681,
+      "observer": "Julian Batista"
     },
     {
       "species": "Bonaparte's Gull",
@@ -4426,11 +4042,11 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 28, 2026 10:50",
-      "checklist_url": "https://ebird.org/checklist/S420857325",
+      "checklist_url": "https://ebird.org/checklist/S420616525",
       "location": "Randalls Island, New York, New York, United States",
       "latitude": 40.7887808,
       "longitude": -73.9219681,
-      "observer": "Xander Vitarelli"
+      "observer": "Theo Bockhorst"
     },
     {
       "species": "Black-headed Gull",
@@ -4438,11 +4054,11 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 28, 2026 10:50",
-      "checklist_url": "https://ebird.org/checklist/S420616525",
+      "checklist_url": "https://ebird.org/checklist/S420857325",
       "location": "Randalls Island, New York, New York, United States",
       "latitude": 40.7887808,
       "longitude": -73.9219681,
-      "observer": "Theo Bockhorst"
+      "observer": "Xander Vitarelli"
     },
     {
       "species": "Black-headed Gull",
@@ -4558,11 +4174,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 13:32",
-      "checklist_url": "https://ebird.org/checklist/S420416621",
+      "checklist_url": "https://ebird.org/checklist/S420416620",
       "location": "West Meadow Wetlands Reserve, Suffolk, New York, United States",
       "latitude": 40.9327414,
       "longitude": -73.1451702,
-      "observer": "Pete Morris"
+      "observer": "Taylor Sturm"
     },
     {
       "species": "Black-headed Gull",
@@ -4570,11 +4186,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 13:32",
-      "checklist_url": "https://ebird.org/checklist/S420416620",
+      "checklist_url": "https://ebird.org/checklist/S420416621",
       "location": "West Meadow Wetlands Reserve, Suffolk, New York, United States",
       "latitude": 40.9327414,
       "longitude": -73.1451702,
-      "observer": "Taylor Sturm"
+      "observer": "Pete Morris"
     },
     {
       "species": "Laughing Gull",
@@ -4664,7 +4280,7 @@
       "species": "Laughing Gull",
       "scientific_name": "Leucophaeus atricilla",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:44",
       "checklist_url": "https://ebird.org/checklist/S421017004",
       "location": "Prospect Park, Kings, New York, United States",
@@ -4834,11 +4450,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 24, 2026 10:55",
-      "checklist_url": "https://ebird.org/checklist/S419369126",
+      "checklist_url": "https://ebird.org/checklist/S419369127",
       "location": "Randalls Island--NE fields and shoreline, New York, New York, United States",
       "latitude": 40.7943072,
       "longitude": -73.9138235,
-      "observer": "Elias Markee-Ratner"
+      "observer": "Patrick Markee"
     },
     {
       "species": "Short-billed Gull",
@@ -4846,11 +4462,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 24, 2026 10:55",
-      "checklist_url": "https://ebird.org/checklist/S419369127",
+      "checklist_url": "https://ebird.org/checklist/S419369126",
       "location": "Randalls Island--NE fields and shoreline, New York, New York, United States",
       "latitude": 40.7943072,
       "longitude": -73.9138235,
-      "observer": "Patrick Markee"
+      "observer": "Elias Markee-Ratner"
     },
     {
       "species": "Short-billed Gull",
@@ -5038,11 +4654,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 24, 2026 10:43",
-      "checklist_url": "https://ebird.org/checklist/S419396685",
+      "checklist_url": "https://ebird.org/checklist/S419396687",
       "location": "Floyd Bennett Field, Kings, New York, United States",
       "latitude": 40.5923453,
       "longitude": -73.8914328,
-      "observer": "chel sea"
+      "observer": "MCHL ____"
     },
     {
       "species": "Lesser Black-backed Gull",
@@ -5050,11 +4666,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 24, 2026 10:43",
-      "checklist_url": "https://ebird.org/checklist/S419396687",
+      "checklist_url": "https://ebird.org/checklist/S419396685",
       "location": "Floyd Bennett Field, Kings, New York, United States",
       "latitude": 40.5923453,
       "longitude": -73.8914328,
-      "observer": "MCHL ____"
+      "observer": "chel sea"
     },
     {
       "species": "Lesser Black-backed Gull",
@@ -5115,18 +4731,6 @@
       "latitude": 42.4022754,
       "longitude": -77.2142529,
       "observer": "Jeremy Collison"
-    },
-    {
-      "species": "Lesser Black-backed Gull",
-      "scientific_name": "Larus fuscus",
-      "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 15:32",
-      "checklist_url": "https://ebird.org/checklist/S421024860",
-      "location": "Plumb Beach--West, Kings, New York, United States",
-      "latitude": 40.5830444,
-      "longitude": -73.93058,
-      "observer": "Yosef Yitzchok Schusterman"
     },
     {
       "species": "Lesser Black-backed Gull",
@@ -5254,11 +4858,11 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 15:26",
-      "checklist_url": "https://ebird.org/checklist/S420991762",
+      "checklist_url": "https://ebird.org/checklist/S420991761",
       "location": "Old Field Point and Lighthouse, Suffolk, New York, United States",
       "latitude": 40.9773181,
       "longitude": -73.1186217,
-      "observer": "Pete Morris"
+      "observer": "Taylor Sturm"
     },
     {
       "species": "Iceland Gull",
@@ -5266,11 +4870,11 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 15:26",
-      "checklist_url": "https://ebird.org/checklist/S420991761",
+      "checklist_url": "https://ebird.org/checklist/S420991762",
       "location": "Old Field Point and Lighthouse, Suffolk, New York, United States",
       "latitude": 40.9773181,
       "longitude": -73.1186217,
-      "observer": "Taylor Sturm"
+      "observer": "Pete Morris"
     },
     {
       "species": "Iceland Gull (Kumlien's)",
@@ -5312,7 +4916,7 @@
       "species": "Iceland Gull (Thayer's)",
       "scientific_name": "Larus glaucoides thayeri",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:44",
       "checklist_url": "https://ebird.org/checklist/S421017004",
       "location": "Prospect Park, Kings, New York, United States",
@@ -5492,19 +5096,7 @@
       "species": "Red-necked Grebe",
       "scientific_name": "Podiceps grisegena",
       "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 27, 2026 07:16",
-      "checklist_url": "https://ebird.org/checklist/S420331420",
-      "location": "Pelham Bay Park--Orchard Beach & parking lot, Bronx, New York, United States",
-      "latitude": 40.8661259,
-      "longitude": -73.794305,
-      "observer": "Stephen Ogunbiyi"
-    },
-    {
-      "species": "Red-necked Grebe",
-      "scientific_name": "Podiceps grisegena",
-      "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:16",
       "checklist_url": "https://ebird.org/checklist/S420347768",
       "location": "Pelham Bay Park--Orchard Beach & parking lot, Bronx, New York, United States",
@@ -5516,13 +5108,25 @@
       "species": "Red-necked Grebe",
       "scientific_name": "Podiceps grisegena",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:16",
       "checklist_url": "https://ebird.org/checklist/S420175061",
       "location": "Pelham Bay Park--Orchard Beach & parking lot, Bronx, New York, United States",
       "latitude": 40.8661259,
       "longitude": -73.794305,
       "observer": "Timothy Graves"
+    },
+    {
+      "species": "Red-necked Grebe",
+      "scientific_name": "Podiceps grisegena",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 07:16",
+      "checklist_url": "https://ebird.org/checklist/S420331420",
+      "location": "Pelham Bay Park--Orchard Beach & parking lot, Bronx, New York, United States",
+      "latitude": 40.8661259,
+      "longitude": -73.794305,
+      "observer": "Stephen Ogunbiyi"
     },
     {
       "species": "Red-necked Grebe",
@@ -5565,6 +5169,18 @@
       "scientific_name": "Podiceps nigricollis",
       "count": "1",
       "status": "CONFIRMED",
+      "date": "Dec 27, 2026 09:28",
+      "checklist_url": "https://ebird.org/checklist/S420205161",
+      "location": "716 NY-9P, Saratoga Springs US-NY (43.0081,-73.7303), Saratoga, New York, United States",
+      "latitude": 43.008112,
+      "longitude": -73.730339,
+      "observer": "Scott Peterson"
+    },
+    {
+      "species": "Eared Grebe",
+      "scientific_name": "Podiceps nigricollis",
+      "count": "1",
+      "status": "CONFIRMED",
       "date": "Dec 27, 2026 14:17",
       "checklist_url": "https://ebird.org/checklist/S420304060",
       "location": "Church parking area, Saratoga, New York, United States",
@@ -5590,11 +5206,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 13:57",
-      "checklist_url": "https://ebird.org/checklist/S420307021",
+      "checklist_url": "https://ebird.org/checklist/S420310727",
       "location": "Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",
       "latitude": 40.6179,
       "longitude": -73.83024,
-      "observer": "C. Alex Ewing"
+      "observer": "Alex B. Ewing"
     },
     {
       "species": "Eared Grebe",
@@ -5614,11 +5230,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 13:57",
-      "checklist_url": "https://ebird.org/checklist/S420310727",
+      "checklist_url": "https://ebird.org/checklist/S420307021",
       "location": "Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",
       "latitude": 40.6179,
       "longitude": -73.83024,
-      "observer": "Alex B. Ewing"
+      "observer": "C. Alex Ewing"
     },
     {
       "species": "Eared Grebe",
@@ -5631,6 +5247,18 @@
       "latitude": 40.6179,
       "longitude": -73.83024,
       "observer": "Benjamin D"
+    },
+    {
+      "species": "Eared Grebe",
+      "scientific_name": "Podiceps nigricollis",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 13:00",
+      "checklist_url": "https://ebird.org/checklist/S419985520",
+      "location": "Jamaica Bay Wildlife Refuge--West Pond, Queens, New York, United States",
+      "latitude": 40.6179,
+      "longitude": -73.83024,
+      "observer": "Amanda Martinez"
     },
     {
       "species": "Eared Grebe",
@@ -5674,11 +5302,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:54",
-      "checklist_url": "https://ebird.org/checklist/S420922491",
+      "checklist_url": "https://ebird.org/checklist/S420922732",
       "location": "Saratoga Lake, east shore (9P), Saratoga, New York, United States",
       "latitude": 43.009,
       "longitude": -73.7302,
-      "observer": "Rich White"
+      "observer": "Danielle White"
     },
     {
       "species": "Eared Grebe",
@@ -5686,11 +5314,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:54",
-      "checklist_url": "https://ebird.org/checklist/S420922732",
+      "checklist_url": "https://ebird.org/checklist/S420922491",
       "location": "Saratoga Lake, east shore (9P), Saratoga, New York, United States",
       "latitude": 43.009,
       "longitude": -73.7302,
-      "observer": "Danielle White"
+      "observer": "Rich White"
     },
     {
       "species": "Eared Grebe",
@@ -5805,6 +5433,18 @@
       "scientific_name": "Podiceps nigricollis",
       "count": "1",
       "status": "CONFIRMED",
+      "date": "Dec 27, 2026 09:21",
+      "checklist_url": "https://ebird.org/checklist/S420181678",
+      "location": "Saratoga Lake, east shore (9P), Saratoga, New York, United States",
+      "latitude": 43.009,
+      "longitude": -73.7302,
+      "observer": "Tom Collins"
+    },
+    {
+      "species": "Eared Grebe",
+      "scientific_name": "Podiceps nigricollis",
+      "count": "1",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 10:40",
       "checklist_url": "https://ebird.org/checklist/S421006617",
       "location": "St. Isaac Jogues Chapel, Saratoga Lake, Saratoga, New York, United States",
@@ -5819,6 +5459,18 @@
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 08:39",
       "checklist_url": "https://ebird.org/checklist/S420999539",
+      "location": "St. Isaac Jogues Mission, NY-9P--Saratoga Lake, Saratoga, New York, United States",
+      "latitude": 43.0082004,
+      "longitude": -73.7303456,
+      "observer": "Lindsey Duval"
+    },
+    {
+      "species": "Eared Grebe",
+      "scientific_name": "Podiceps nigricollis",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 08:20",
+      "checklist_url": "https://ebird.org/checklist/S420271714",
       "location": "St. Isaac Jogues Mission, NY-9P--Saratoga Lake, Saratoga, New York, United States",
       "latitude": 43.0082004,
       "longitude": -73.7303456,
@@ -5914,11 +5566,11 @@
       "count": "3",
       "status": "CONFIRMED",
       "date": "Dec 28, 2026 12:43",
-      "checklist_url": "https://ebird.org/checklist/S420607567",
+      "checklist_url": "https://ebird.org/checklist/S420607490",
       "location": "City Island, Belden Point, Bronx, New York, United States",
       "latitude": 40.8376243,
       "longitude": -73.7829097,
-      "observer": "Julian Batista"
+      "observer": "Ant Taboada"
     },
     {
       "species": "Northern Gannet",
@@ -5926,11 +5578,11 @@
       "count": "3",
       "status": "CONFIRMED",
       "date": "Dec 28, 2026 12:43",
-      "checklist_url": "https://ebird.org/checklist/S420607490",
+      "checklist_url": "https://ebird.org/checklist/S420607567",
       "location": "City Island, Belden Point, Bronx, New York, United States",
       "latitude": 40.8376243,
       "longitude": -73.7829097,
-      "observer": "Ant Taboada"
+      "observer": "Julian Batista"
     },
     {
       "species": "Northern Gannet",
@@ -6046,18 +5698,6 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 10:02",
-      "checklist_url": "https://ebird.org/checklist/S420394926",
-      "location": "Montezuma NWR--Visitor Center area, Seneca, New York, United States",
-      "latitude": 42.9669441,
-      "longitude": -76.7409772,
-      "observer": "Jay McGowan"
-    },
-    {
-      "species": "Great Egret (American)",
-      "scientific_name": "Ardea alba egretta",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 10:02",
       "checklist_url": "https://ebird.org/checklist/S420394928",
       "location": "Montezuma NWR--Visitor Center area, Seneca, New York, United States",
       "latitude": 42.9669441,
@@ -6065,16 +5705,16 @@
       "observer": "Kevin McGowan"
     },
     {
-      "species": "Great Egret",
-      "scientific_name": "Ardea alba",
-      "count": "3",
+      "species": "Great Egret (American)",
+      "scientific_name": "Ardea alba egretta",
+      "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 27, 2026 07:45",
-      "checklist_url": "https://ebird.org/checklist/S420268319",
-      "location": "Pelham Bay Park--Bartow-Pell Mansion, Bronx, New York, United States",
-      "latitude": 40.8724096,
-      "longitude": -73.8055301,
-      "observer": "Hailey Clancy"
+      "date": "Dec 27, 2026 10:02",
+      "checklist_url": "https://ebird.org/checklist/S420394926",
+      "location": "Montezuma NWR--Visitor Center area, Seneca, New York, United States",
+      "latitude": 42.9669441,
+      "longitude": -76.7409772,
+      "observer": "Jay McGowan"
     },
     {
       "species": "Great Egret",
@@ -6087,6 +5727,18 @@
       "latitude": 40.8724096,
       "longitude": -73.8055301,
       "observer": "Karlo Mirth"
+    },
+    {
+      "species": "Great Egret",
+      "scientific_name": "Ardea alba",
+      "count": "3",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 07:45",
+      "checklist_url": "https://ebird.org/checklist/S420268319",
+      "location": "Pelham Bay Park--Bartow-Pell Mansion, Bronx, New York, United States",
+      "latitude": 40.8724096,
+      "longitude": -73.8055301,
+      "observer": "Hailey Clancy"
     },
     {
       "species": "Great Egret",
@@ -6140,6 +5792,42 @@
       "species": "Great Egret",
       "scientific_name": "Ardea alba",
       "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 07:14",
+      "checklist_url": "https://ebird.org/checklist/S420530508",
+      "location": "Pelham Bay Park--Landfill, Bronx, New York, United States",
+      "latitude": 40.8575128,
+      "longitude": -73.8161184,
+      "observer": "David Geiger"
+    },
+    {
+      "species": "Great Egret",
+      "scientific_name": "Ardea alba",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 07:14",
+      "checklist_url": "https://ebird.org/checklist/S420206640",
+      "location": "Pelham Bay Park--Landfill, Bronx, New York, United States",
+      "latitude": 40.8575128,
+      "longitude": -73.8161184,
+      "observer": "Alyssa Bueno"
+    },
+    {
+      "species": "Great Egret",
+      "scientific_name": "Ardea alba",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 07:14",
+      "checklist_url": "https://ebird.org/checklist/S420280317",
+      "location": "Pelham Bay Park--Landfill, Bronx, New York, United States",
+      "latitude": 40.8575128,
+      "longitude": -73.8161184,
+      "observer": "Yasmine Awais"
+    },
+    {
+      "species": "Great Egret",
+      "scientific_name": "Ardea alba",
+      "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 08:20",
       "checklist_url": "https://ebird.org/checklist/S420203928",
@@ -6147,30 +5835,6 @@
       "latitude": 40.8564741,
       "longitude": -73.8006581,
       "observer": "Robin Lloyd"
-    },
-    {
-      "species": "Great Egret",
-      "scientific_name": "Ardea alba",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 08:00",
-      "checklist_url": "https://ebird.org/checklist/S420333074",
-      "location": "Pelham Bay Park--Rodmans Neck, Bronx, New York, United States",
-      "latitude": 40.8564741,
-      "longitude": -73.8006581,
-      "observer": "Laura Juner"
-    },
-    {
-      "species": "Great Egret",
-      "scientific_name": "Ardea alba",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 08:00",
-      "checklist_url": "https://ebird.org/checklist/S420322602",
-      "location": "Pelham Bay Park--Rodmans Neck, Bronx, New York, United States",
-      "latitude": 40.8564741,
-      "longitude": -73.8006581,
-      "observer": "Anonymous eBirder"
     },
     {
       "species": "Great Egret",
@@ -6190,6 +5854,30 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 08:00",
+      "checklist_url": "https://ebird.org/checklist/S420322602",
+      "location": "Pelham Bay Park--Rodmans Neck, Bronx, New York, United States",
+      "latitude": 40.8564741,
+      "longitude": -73.8006581,
+      "observer": "Anonymous eBirder"
+    },
+    {
+      "species": "Great Egret",
+      "scientific_name": "Ardea alba",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 08:00",
+      "checklist_url": "https://ebird.org/checklist/S420333074",
+      "location": "Pelham Bay Park--Rodmans Neck, Bronx, New York, United States",
+      "latitude": 40.8564741,
+      "longitude": -73.8006581,
+      "observer": "Laura Juner"
+    },
+    {
+      "species": "Great Egret",
+      "scientific_name": "Ardea alba",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 08:00",
       "checklist_url": "https://ebird.org/checklist/S420287152",
       "location": "Pelham Bay Park--Rodmans Neck, Bronx, New York, United States",
       "latitude": 40.8564741,
@@ -6202,11 +5890,11 @@
       "count": "4",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 08:08",
-      "checklist_url": "https://ebird.org/checklist/S420639561",
+      "checklist_url": "https://ebird.org/checklist/S420269795",
       "location": "Pelham Bay Park--Turtle Cove, Bronx, New York, United States",
       "latitude": 40.8619109,
       "longitude": -73.8049561,
-      "observer": "Ian Resnick"
+      "observer": "Donna Schulman"
     },
     {
       "species": "Great Egret",
@@ -6214,11 +5902,11 @@
       "count": "4",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 08:08",
-      "checklist_url": "https://ebird.org/checklist/S420269795",
+      "checklist_url": "https://ebird.org/checklist/S420639561",
       "location": "Pelham Bay Park--Turtle Cove, Bronx, New York, United States",
       "latitude": 40.8619109,
       "longitude": -73.8049561,
-      "observer": "Donna Schulman"
+      "observer": "Ian Resnick"
     },
     {
       "species": "Great Egret",
@@ -6274,6 +5962,18 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 09:17",
+      "checklist_url": "https://ebird.org/checklist/S420329383",
+      "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
+      "latitude": 40.8715659,
+      "longitude": -73.7853384,
+      "observer": "Stephen Ogunbiyi"
+    },
+    {
+      "species": "Great Egret",
+      "scientific_name": "Ardea alba",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 09:17",
       "checklist_url": "https://ebird.org/checklist/S420679472",
       "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
       "latitude": 40.8715659,
@@ -6284,13 +5984,13 @@
       "species": "Great Egret",
       "scientific_name": "Ardea alba",
       "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 09:17",
-      "checklist_url": "https://ebird.org/checklist/S420329383",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 14:08",
+      "checklist_url": "https://ebird.org/checklist/S420043101",
       "location": "Pelham Bay Park--Twin Islands, Bronx, New York, United States",
       "latitude": 40.8715659,
       "longitude": -73.7853384,
-      "observer": "Stephen Ogunbiyi"
+      "observer": "\ud83e\udd89Richard Aracil\ud83e\udd85"
     },
     {
       "species": "Great Egret",
@@ -6334,11 +6034,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:17",
-      "checklist_url": "https://ebird.org/checklist/S420201471",
+      "checklist_url": "https://ebird.org/checklist/S420138348",
       "location": "345 Montauk Hwy, East Moriches US-NY 40.81050, -72.75810, Suffolk, New York, United States",
       "latitude": 40.810504,
       "longitude": -72.758099,
-      "observer": "Brian M"
+      "observer": "Steve Biasetti"
     },
     {
       "species": "Black Vulture",
@@ -6346,11 +6046,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:17",
-      "checklist_url": "https://ebird.org/checklist/S420138348",
+      "checklist_url": "https://ebird.org/checklist/S420201471",
       "location": "345 Montauk Hwy, East Moriches US-NY 40.81050, -72.75810, Suffolk, New York, United States",
       "latitude": 40.810504,
       "longitude": -72.758099,
-      "observer": "Steve Biasetti"
+      "observer": "Brian M"
     },
     {
       "species": "Black Vulture",
@@ -6538,6 +6238,18 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 15:05",
+      "checklist_url": "https://ebird.org/checklist/S419961959",
+      "location": "Nations Rd. IBA, Livingston, New York, United States",
+      "latitude": 42.8705649,
+      "longitude": -77.8070221,
+      "observer": "Peter Thompson"
+    },
+    {
+      "species": "Rough-legged Hawk",
+      "scientific_name": "Buteo lagopus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 15:05",
       "checklist_url": "https://ebird.org/checklist/S419961962",
       "location": "Nations Rd. IBA, Livingston, New York, United States",
       "latitude": 42.8705649,
@@ -6561,24 +6273,12 @@
       "scientific_name": "Buteo lagopus",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 26, 2026 15:05",
-      "checklist_url": "https://ebird.org/checklist/S419961959",
-      "location": "Nations Rd. IBA, Livingston, New York, United States",
-      "latitude": 42.8705649,
-      "longitude": -77.8070221,
-      "observer": "Peter Thompson"
-    },
-    {
-      "species": "Rough-legged Hawk",
-      "scientific_name": "Buteo lagopus",
-      "count": "1",
-      "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:36",
-      "checklist_url": "https://ebird.org/checklist/S420006581",
+      "checklist_url": "https://ebird.org/checklist/S420716816",
       "location": "Nations Rd. IBA--Hogmire Rd., Livingston, New York, United States",
       "latitude": 42.8751695,
       "longitude": -77.7963352,
-      "observer": "niki banke"
+      "observer": "Stephen Goodrick"
     },
     {
       "species": "Rough-legged Hawk",
@@ -6598,11 +6298,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:36",
-      "checklist_url": "https://ebird.org/checklist/S419936646",
+      "checklist_url": "https://ebird.org/checklist/S420006581",
       "location": "Nations Rd. IBA--Hogmire Rd., Livingston, New York, United States",
       "latitude": 42.8751695,
       "longitude": -77.7963352,
-      "observer": "WENDELIN LONG"
+      "observer": "niki banke"
     },
     {
       "species": "Rough-legged Hawk",
@@ -6610,11 +6310,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:36",
-      "checklist_url": "https://ebird.org/checklist/S420716816",
+      "checklist_url": "https://ebird.org/checklist/S419936646",
       "location": "Nations Rd. IBA--Hogmire Rd., Livingston, New York, United States",
       "latitude": 42.8751695,
       "longitude": -77.7963352,
-      "observer": "Stephen Goodrick"
+      "observer": "WENDELIN LONG"
     },
     {
       "species": "Rough-legged Hawk",
@@ -6646,30 +6346,6 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 15:10",
-      "checklist_url": "https://ebird.org/checklist/S420014471",
-      "location": "Nations Rd. IBA--Little Rd., Livingston, New York, United States",
-      "latitude": 42.8845106,
-      "longitude": -77.7974752,
-      "observer": "Christine Wade"
-    },
-    {
-      "species": "Rough-legged Hawk",
-      "scientific_name": "Buteo lagopus",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 15:10",
-      "checklist_url": "https://ebird.org/checklist/S419942290",
-      "location": "Nations Rd. IBA--Little Rd., Livingston, New York, United States",
-      "latitude": 42.8845106,
-      "longitude": -77.7974752,
-      "observer": "WENDELIN LONG"
-    },
-    {
-      "species": "Rough-legged Hawk",
-      "scientific_name": "Buteo lagopus",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 15:10",
       "checklist_url": "https://ebird.org/checklist/S420716813",
       "location": "Nations Rd. IBA--Little Rd., Livingston, New York, United States",
       "latitude": 42.8845106,
@@ -6687,6 +6363,30 @@
       "latitude": 42.8845106,
       "longitude": -77.7974752,
       "observer": "niki banke"
+    },
+    {
+      "species": "Rough-legged Hawk",
+      "scientific_name": "Buteo lagopus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 15:10",
+      "checklist_url": "https://ebird.org/checklist/S420014471",
+      "location": "Nations Rd. IBA--Little Rd., Livingston, New York, United States",
+      "latitude": 42.8845106,
+      "longitude": -77.7974752,
+      "observer": "Christine Wade"
+    },
+    {
+      "species": "Rough-legged Hawk",
+      "scientific_name": "Buteo lagopus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 15:10",
+      "checklist_url": "https://ebird.org/checklist/S419942290",
+      "location": "Nations Rd. IBA--Little Rd., Livingston, New York, United States",
+      "latitude": 42.8845106,
+      "longitude": -77.7974752,
+      "observer": "WENDELIN LONG"
     },
     {
       "species": "Rough-legged Hawk",
@@ -6723,6 +6423,54 @@
       "latitude": 40.8980462,
       "longitude": -73.8859475,
       "observer": "Julian Batista"
+    },
+    {
+      "species": "Barred Owl",
+      "scientific_name": "Strix varia",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 05:59",
+      "checklist_url": "https://ebird.org/checklist/S420111647",
+      "location": "Auto selected 43.17683, -78.93036, Niagara, New York, United States",
+      "latitude": 43.176828,
+      "longitude": -78.93036,
+      "observer": "Katelyn Davis"
+    },
+    {
+      "species": "Barred Owl",
+      "scientific_name": "Strix varia",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 05:59",
+      "checklist_url": "https://ebird.org/checklist/S420111648",
+      "location": "Auto selected 43.17683, -78.93036, Niagara, New York, United States",
+      "latitude": 43.176828,
+      "longitude": -78.93036,
+      "observer": "Devin Banning"
+    },
+    {
+      "species": "Barred Owl",
+      "scientific_name": "Strix varia",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 05:36",
+      "checklist_url": "https://ebird.org/checklist/S420132267",
+      "location": "Bond Lake County Park, Niagara, New York, United States",
+      "latitude": 43.1807109,
+      "longitude": -78.9089023,
+      "observer": "Willie D'Anna"
+    },
+    {
+      "species": "Barred Owl",
+      "scientific_name": "Strix varia",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 27, 2026 05:36",
+      "checklist_url": "https://ebird.org/checklist/S420132265",
+      "location": "Bond Lake County Park, Niagara, New York, United States",
+      "latitude": 43.1807109,
+      "longitude": -78.9089023,
+      "observer": "Joel Strong"
     },
     {
       "species": "Barred Owl",
@@ -6970,11 +6718,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 08:00",
-      "checklist_url": "https://ebird.org/checklist/S420333074",
+      "checklist_url": "https://ebird.org/checklist/S420287152",
       "location": "Pelham Bay Park--Rodmans Neck, Bronx, New York, United States",
       "latitude": 40.8564741,
       "longitude": -73.8006581,
-      "observer": "Laura Juner"
+      "observer": "Maria Sutherland"
     },
     {
       "species": "Barred Owl",
@@ -6994,11 +6742,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 08:00",
-      "checklist_url": "https://ebird.org/checklist/S420287152",
+      "checklist_url": "https://ebird.org/checklist/S420322602",
       "location": "Pelham Bay Park--Rodmans Neck, Bronx, New York, United States",
       "latitude": 40.8564741,
       "longitude": -73.8006581,
-      "observer": "Maria Sutherland"
+      "observer": "Anonymous eBirder"
     },
     {
       "species": "Barred Owl",
@@ -7006,11 +6754,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 08:00",
-      "checklist_url": "https://ebird.org/checklist/S420322602",
+      "checklist_url": "https://ebird.org/checklist/S420333074",
       "location": "Pelham Bay Park--Rodmans Neck, Bronx, New York, United States",
       "latitude": 40.8564741,
       "longitude": -73.8006581,
-      "observer": "Anonymous eBirder"
+      "observer": "Laura Juner"
     },
     {
       "species": "Short-eared Owl",
@@ -7042,35 +6790,11 @@
       "count": "2",
       "status": "UNCONFIRMED",
       "date": "Dec 26, 2026 16:44",
-      "checklist_url": "https://ebird.org/checklist/S420005346",
-      "location": "Red Barn on Jug Point Rd, Oneida, New York, United States",
-      "latitude": 43.1699203,
-      "longitude": -75.6800298,
-      "observer": "Dylan Brown"
-    },
-    {
-      "species": "Short-eared Owl",
-      "scientific_name": "Asio flammeus",
-      "count": "2",
-      "status": "UNCONFIRMED",
-      "date": "Dec 26, 2026 16:44",
       "checklist_url": "https://ebird.org/checklist/S420023084",
       "location": "Red Barn on Jug Point Rd, Oneida, New York, United States",
       "latitude": 43.1699203,
       "longitude": -75.6800298,
       "observer": "Todd Brown"
-    },
-    {
-      "species": "Short-eared Owl",
-      "scientific_name": "Asio flammeus",
-      "count": "2",
-      "status": "UNCONFIRMED",
-      "date": "Dec 26, 2026 16:44",
-      "checklist_url": "https://ebird.org/checklist/S419982200",
-      "location": "Red Barn on Jug Point Rd, Oneida, New York, United States",
-      "latitude": 43.1699203,
-      "longitude": -75.6800298,
-      "observer": "Tim Wing"
     },
     {
       "species": "Short-eared Owl",
@@ -7095,6 +6819,30 @@
       "latitude": 43.1699203,
       "longitude": -75.6800298,
       "observer": "Matthew Voelker"
+    },
+    {
+      "species": "Short-eared Owl",
+      "scientific_name": "Asio flammeus",
+      "count": "2",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 16:44",
+      "checklist_url": "https://ebird.org/checklist/S420005346",
+      "location": "Red Barn on Jug Point Rd, Oneida, New York, United States",
+      "latitude": 43.1699203,
+      "longitude": -75.6800298,
+      "observer": "Dylan Brown"
+    },
+    {
+      "species": "Short-eared Owl",
+      "scientific_name": "Asio flammeus",
+      "count": "2",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 16:44",
+      "checklist_url": "https://ebird.org/checklist/S419982200",
+      "location": "Red Barn on Jug Point Rd, Oneida, New York, United States",
+      "latitude": 43.1699203,
+      "longitude": -75.6800298,
+      "observer": "Tim Wing"
     },
     {
       "species": "Red-headed Woodpecker",
@@ -7281,12 +7029,48 @@
       "scientific_name": "Melanerpes erythrocephalus",
       "count": "1",
       "status": "CONFIRMED",
+      "date": "Dec 26, 2026 15:18",
+      "checklist_url": "https://ebird.org/checklist/S419967406",
+      "location": "Corlears Hook Park, New York, New York, United States",
+      "latitude": 40.711874,
+      "longitude": -73.979728,
+      "observer": "Marcella Durand"
+    },
+    {
+      "species": "Red-headed Woodpecker",
+      "scientific_name": "Melanerpes erythrocephalus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:43",
+      "checklist_url": "https://ebird.org/checklist/S419957641",
+      "location": "Corlears Hook Park, New York, New York, United States",
+      "latitude": 40.711874,
+      "longitude": -73.979728,
+      "observer": "Forrest Almasi"
+    },
+    {
+      "species": "Red-headed Woodpecker",
+      "scientific_name": "Melanerpes erythrocephalus",
+      "count": "1",
+      "status": "CONFIRMED",
       "date": "Dec 27, 2026 15:06",
       "checklist_url": "https://ebird.org/checklist/S420382349",
       "location": "Coxsackie Creek Grassland Preserve, Greene, New York, United States",
       "latitude": 42.3734151,
       "longitude": -73.8229966,
       "observer": "Yana Levchinsky"
+    },
+    {
+      "species": "Red-headed Woodpecker",
+      "scientific_name": "Melanerpes erythrocephalus",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 14:30",
+      "checklist_url": "https://ebird.org/checklist/S420360634",
+      "location": "East River Park, Manhattan, New York, New York, United States",
+      "latitude": 40.7192849,
+      "longitude": -73.9738754,
+      "observer": "Florence Marcisak"
     },
     {
       "species": "Red-headed Woodpecker",
@@ -7335,6 +7119,18 @@
       "latitude": 40.9560952,
       "longitude": -73.7037651,
       "observer": "Lia Rodriguez"
+    },
+    {
+      "species": "Red-headed Woodpecker",
+      "scientific_name": "Melanerpes erythrocephalus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:53",
+      "checklist_url": "https://ebird.org/checklist/S420012861",
+      "location": "Marshlands Conservancy, Westchester, New York, United States",
+      "latitude": 40.9560952,
+      "longitude": -73.7037651,
+      "observer": "Steph C"
     },
     {
       "species": "Red-headed Woodpecker",
@@ -7402,11 +7198,11 @@
       "count": "",
       "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 07:25",
-      "checklist_url": "https://ebird.org/checklist/S420293913",
+      "checklist_url": "https://ebird.org/checklist/S420349265",
       "location": "Van Cortlandt Park--Southwest Zone, Bronx, New York, United States",
       "latitude": 40.8941483,
       "longitude": -73.8929476,
-      "observer": "Jeff Gore"
+      "observer": "Julia Li"
     },
     {
       "species": "Pileated Woodpecker",
@@ -7426,11 +7222,11 @@
       "count": "",
       "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 07:25",
-      "checklist_url": "https://ebird.org/checklist/S420349265",
+      "checklist_url": "https://ebird.org/checklist/S420293913",
       "location": "Van Cortlandt Park--Southwest Zone, Bronx, New York, United States",
       "latitude": 40.8941483,
       "longitude": -73.8929476,
-      "observer": "Julia Li"
+      "observer": "Jeff Gore"
     },
     {
       "species": "Pileated Woodpecker",
@@ -7486,11 +7282,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 08:38",
-      "checklist_url": "https://ebird.org/checklist/S419844563",
+      "checklist_url": "https://ebird.org/checklist/S420177819",
       "location": "Edwards Farm and Townsend Memorial Overlook, Suffolk, New York, United States",
       "latitude": 41.1483566,
       "longitude": -72.2544943,
-      "observer": "Hugh McGuinness"
+      "observer": "brian kane"
     },
     {
       "species": "Eastern Phoebe",
@@ -7498,11 +7294,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 08:38",
-      "checklist_url": "https://ebird.org/checklist/S420177819",
+      "checklist_url": "https://ebird.org/checklist/S419844563",
       "location": "Edwards Farm and Townsend Memorial Overlook, Suffolk, New York, United States",
       "latitude": 41.1483566,
       "longitude": -72.2544943,
-      "observer": "brian kane"
+      "observer": "Hugh McGuinness"
     },
     {
       "species": "Eastern Phoebe",
@@ -7534,11 +7330,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:19",
-      "checklist_url": "https://ebird.org/checklist/S420338753",
+      "checklist_url": "https://ebird.org/checklist/S420177781",
       "location": "Narrow River Rd., Orient, Suffolk, New York, United States",
       "latitude": 41.1403084,
       "longitude": -72.2839192,
-      "observer": "Peter Polshek"
+      "observer": "brian kane"
     },
     {
       "species": "Eastern Phoebe",
@@ -7558,11 +7354,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:19",
-      "checklist_url": "https://ebird.org/checklist/S420177781",
+      "checklist_url": "https://ebird.org/checklist/S420338753",
       "location": "Narrow River Rd., Orient, Suffolk, New York, United States",
       "latitude": 41.1403084,
       "longitude": -72.2839192,
-      "observer": "brian kane"
+      "observer": "Peter Polshek"
     },
     {
       "species": "Eastern Phoebe",
@@ -7618,6 +7414,18 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 16:03",
+      "checklist_url": "https://ebird.org/checklist/S420346845",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "Charlie Ewing"
+    },
+    {
+      "species": "Ash-throated Flycatcher",
+      "scientific_name": "Myiarchus cinerascens",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 16:03",
       "checklist_url": "https://ebird.org/checklist/S420346846",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
@@ -7635,18 +7443,6 @@
       "latitude": 40.6541609,
       "longitude": -74.0204451,
       "observer": "Alex B. Ewing"
-    },
-    {
-      "species": "Ash-throated Flycatcher",
-      "scientific_name": "Myiarchus cinerascens",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 16:03",
-      "checklist_url": "https://ebird.org/checklist/S420346845",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Charlie Ewing"
     },
     {
       "species": "Ash-throated Flycatcher",
@@ -7690,11 +7486,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 13:47",
-      "checklist_url": "https://ebird.org/checklist/S420869097",
+      "checklist_url": "https://ebird.org/checklist/S420312356",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
-      "observer": "David Holtz"
+      "observer": "Sakura Akiyama"
     },
     {
       "species": "Ash-throated Flycatcher",
@@ -7702,11 +7498,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 13:47",
-      "checklist_url": "https://ebird.org/checklist/S420312356",
+      "checklist_url": "https://ebird.org/checklist/S420869097",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
-      "observer": "Sakura Akiyama"
+      "observer": "David Holtz"
     },
     {
       "species": "Ash-throated Flycatcher",
@@ -7834,18 +7630,6 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 23, 2026 08:35",
-      "checklist_url": "https://ebird.org/checklist/S419139096",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Nick Dawson"
-    },
-    {
-      "species": "Ash-throated Flycatcher",
-      "scientific_name": "Myiarchus cinerascens",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 23, 2026 08:35",
       "checklist_url": "https://ebird.org/checklist/S419139097",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
@@ -7857,12 +7641,36 @@
       "scientific_name": "Myiarchus cinerascens",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:53",
-      "checklist_url": "https://ebird.org/checklist/S420933480",
-      "location": "Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",
-      "latitude": 40.5848762,
-      "longitude": -73.9945752,
-      "observer": "Casey Ferio"
+      "date": "Dec 23, 2026 08:35",
+      "checklist_url": "https://ebird.org/checklist/S419139902",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "jules w"
+    },
+    {
+      "species": "Ash-throated Flycatcher",
+      "scientific_name": "Myiarchus cinerascens",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 23, 2026 08:35",
+      "checklist_url": "https://ebird.org/checklist/S419149476",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "Joshua Lam"
+    },
+    {
+      "species": "Ash-throated Flycatcher",
+      "scientific_name": "Myiarchus cinerascens",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 23, 2026 08:35",
+      "checklist_url": "https://ebird.org/checklist/S419139096",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "Nick Dawson"
     },
     {
       "species": "Ash-throated Flycatcher",
@@ -7875,6 +7683,18 @@
       "latitude": 40.5848762,
       "longitude": -73.9945752,
       "observer": "Ant Taboada"
+    },
+    {
+      "species": "Ash-throated Flycatcher",
+      "scientific_name": "Myiarchus cinerascens",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 11:53",
+      "checklist_url": "https://ebird.org/checklist/S420933480",
+      "location": "Calvert Vaux Park (Dreier-Offerman Park), Kings, New York, United States",
+      "latitude": 40.5848762,
+      "longitude": -73.9945752,
+      "observer": "Casey Ferio"
     },
     {
       "species": "Ash-throated Flycatcher",
@@ -7906,11 +7726,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 14:53",
-      "checklist_url": "https://ebird.org/checklist/S420972162",
+      "checklist_url": "https://ebird.org/checklist/S420972161",
       "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
       "latitude": 40.5072899,
       "longitude": -74.2180324,
-      "observer": "Anonymous eBirder"
+      "observer": "Trevor Dudley"
     },
     {
       "species": "Fork-tailed Flycatcher",
@@ -7918,11 +7738,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 14:53",
-      "checklist_url": "https://ebird.org/checklist/S420972161",
+      "checklist_url": "https://ebird.org/checklist/S420972162",
       "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
       "latitude": 40.5072899,
       "longitude": -74.2180324,
-      "observer": "Trevor Dudley"
+      "observer": "Anonymous eBirder"
     },
     {
       "species": "Fork-tailed Flycatcher",
@@ -7942,11 +7762,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:14",
-      "checklist_url": "https://ebird.org/checklist/S420938172",
+      "checklist_url": "https://ebird.org/checklist/S420938173",
       "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
       "latitude": 40.5072899,
       "longitude": -74.2180324,
-      "observer": "Jack Niland"
+      "observer": "Denis Niland"
     },
     {
       "species": "Fork-tailed Flycatcher",
@@ -7954,11 +7774,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:14",
-      "checklist_url": "https://ebird.org/checklist/S420938173",
+      "checklist_url": "https://ebird.org/checklist/S420938172",
       "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
       "latitude": 40.5072899,
       "longitude": -74.2180324,
-      "observer": "Denis Niland"
+      "observer": "Jack Niland"
     },
     {
       "species": "Fork-tailed Flycatcher",
@@ -8050,11 +7870,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 14:36",
-      "checklist_url": "https://ebird.org/checklist/S420331474",
+      "checklist_url": "https://ebird.org/checklist/S420331473",
       "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
       "latitude": 40.5072899,
       "longitude": -74.2180324,
-      "observer": "Michael Kupfer"
+      "observer": "Ashley Norton"
     },
     {
       "species": "Fork-tailed Flycatcher",
@@ -8062,11 +7882,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 14:36",
-      "checklist_url": "https://ebird.org/checklist/S420331473",
+      "checklist_url": "https://ebird.org/checklist/S420331474",
       "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
       "latitude": 40.5072899,
       "longitude": -74.2180324,
-      "observer": "Ashley Norton"
+      "observer": "Michael Kupfer"
     },
     {
       "species": "Fork-tailed Flycatcher",
@@ -8189,16 +8009,52 @@
       "observer": "Matt Johnson"
     },
     {
-      "species": "Fork-tailed Flycatcher (savana)",
-      "scientific_name": "Tyrannus savana savana",
+      "species": "Fork-tailed Flycatcher",
+      "scientific_name": "Tyrannus savana",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 24, 2026 12:34",
-      "checklist_url": "https://ebird.org/checklist/S419407136",
+      "date": "Dec 26, 2026 08:14",
+      "checklist_url": "https://ebird.org/checklist/S420006449",
       "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
       "latitude": 40.5072899,
       "longitude": -74.2180324,
-      "observer": "Zachary Johnson"
+      "observer": "Anonymous eBirder"
+    },
+    {
+      "species": "Fork-tailed Flycatcher",
+      "scientific_name": "Tyrannus savana",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 07:20",
+      "checklist_url": "https://ebird.org/checklist/S419831581",
+      "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
+      "latitude": 40.5072899,
+      "longitude": -74.2180324,
+      "observer": "Omar Alui"
+    },
+    {
+      "species": "Fork-tailed Flycatcher",
+      "scientific_name": "Tyrannus savana",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 07:18",
+      "checklist_url": "https://ebird.org/checklist/S419824537",
+      "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
+      "latitude": 40.5072899,
+      "longitude": -74.2180324,
+      "observer": "Alexander Greenwood"
+    },
+    {
+      "species": "Fork-tailed Flycatcher",
+      "scientific_name": "Tyrannus savana",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 25, 2026 10:10",
+      "checklist_url": "https://ebird.org/checklist/S419609570",
+      "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
+      "latitude": 40.5072899,
+      "longitude": -74.2180324,
+      "observer": "Marco Salvo"
     },
     {
       "species": "Fork-tailed Flycatcher (savana)",
@@ -8211,6 +8067,18 @@
       "latitude": 40.5072899,
       "longitude": -74.2180324,
       "observer": "Edward Johnson"
+    },
+    {
+      "species": "Fork-tailed Flycatcher (savana)",
+      "scientific_name": "Tyrannus savana savana",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 24, 2026 12:34",
+      "checklist_url": "https://ebird.org/checklist/S419407136",
+      "location": "Mt. Loretto Unique Area, Richmond, New York, United States",
+      "latitude": 40.5072899,
+      "longitude": -74.2180324,
+      "observer": "Zachary Johnson"
     },
     {
       "species": "White-eyed Vireo",
@@ -8362,30 +8230,6 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:56",
-      "checklist_url": "https://ebird.org/checklist/S419971282",
-      "location": "192 Cedar Hill Road, Germantown, New York, US (42.081, -73.855), Columbia, New York, United States",
-      "latitude": 42.0806553,
-      "longitude": -73.8545252,
-      "observer": "Chip Blake"
-    },
-    {
-      "species": "Northern Shrike",
-      "scientific_name": "Lanius borealis",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 14:56",
-      "checklist_url": "https://ebird.org/checklist/S420010903",
-      "location": "192 Cedar Hill Road, Germantown, New York, US (42.081, -73.855), Columbia, New York, United States",
-      "latitude": 42.0806553,
-      "longitude": -73.8545252,
-      "observer": "MoMo Chang Pierce"
-    },
-    {
-      "species": "Northern Shrike",
-      "scientific_name": "Lanius borealis",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 14:56",
       "checklist_url": "https://ebird.org/checklist/S420028140",
       "location": "192 Cedar Hill Road, Germantown, New York, US (42.081, -73.855), Columbia, New York, United States",
       "latitude": 42.0806553,
@@ -8409,12 +8253,36 @@
       "scientific_name": "Lanius borealis",
       "count": "1",
       "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:56",
+      "checklist_url": "https://ebird.org/checklist/S419971282",
+      "location": "192 Cedar Hill Road, Germantown, New York, US (42.081, -73.855), Columbia, New York, United States",
+      "latitude": 42.0806553,
+      "longitude": -73.8545252,
+      "observer": "Chip Blake"
+    },
+    {
+      "species": "Northern Shrike",
+      "scientific_name": "Lanius borealis",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:56",
+      "checklist_url": "https://ebird.org/checklist/S420010903",
+      "location": "192 Cedar Hill Road, Germantown, New York, US (42.081, -73.855), Columbia, New York, United States",
+      "latitude": 42.0806553,
+      "longitude": -73.8545252,
+      "observer": "MoMo Chang Pierce"
+    },
+    {
+      "species": "Northern Shrike",
+      "scientific_name": "Lanius borealis",
+      "count": "1",
+      "status": "CONFIRMED",
       "date": "Dec 25, 2026 10:48",
-      "checklist_url": "https://ebird.org/checklist/S419589563",
+      "checklist_url": "https://ebird.org/checklist/S419589568",
       "location": "1\u201399 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",
       "latitude": 43.25702,
       "longitude": -76.259934,
-      "observer": "Kayla Fisk"
+      "observer": "Melinda Fisk"
     },
     {
       "species": "Northern Shrike",
@@ -8434,11 +8302,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 25, 2026 10:48",
-      "checklist_url": "https://ebird.org/checklist/S419589568",
+      "checklist_url": "https://ebird.org/checklist/S419589563",
       "location": "1\u201399 Sutton Rd, Pennellville US-NY 43.25702, -76.25993, Oswego, New York, United States",
       "latitude": 43.25702,
       "longitude": -76.259934,
-      "observer": "Melinda Fisk"
+      "observer": "Kayla Fisk"
     },
     {
       "species": "Northern Shrike",
@@ -8470,11 +8338,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 14:24",
-      "checklist_url": "https://ebird.org/checklist/S420394647",
+      "checklist_url": "https://ebird.org/checklist/S420394648",
       "location": "Montezuma (NMWMA)--Carncross Rd., Wayne, New York, United States",
       "latitude": 43.0787739,
       "longitude": -76.7080184,
-      "observer": "Jay McGowan"
+      "observer": "Kevin McGowan"
     },
     {
       "species": "Northern Shrike",
@@ -8482,11 +8350,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 14:24",
-      "checklist_url": "https://ebird.org/checklist/S420394648",
+      "checklist_url": "https://ebird.org/checklist/S420394647",
       "location": "Montezuma (NMWMA)--Carncross Rd., Wayne, New York, United States",
       "latitude": 43.0787739,
       "longitude": -76.7080184,
-      "observer": "Kevin McGowan"
+      "observer": "Jay McGowan"
     },
     {
       "species": "Northern Shrike",
@@ -8590,11 +8458,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 23, 2026 11:08",
-      "checklist_url": "https://ebird.org/checklist/S419173249",
+      "checklist_url": "https://ebird.org/checklist/S419183309",
       "location": "Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",
       "latitude": 40.6392421,
       "longitude": -73.8730258,
-      "observer": "T Z"
+      "observer": "E. Cano-Zaretsky"
     },
     {
       "species": "Northern Shrike",
@@ -8602,11 +8470,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 23, 2026 11:08",
-      "checklist_url": "https://ebird.org/checklist/S419183309",
+      "checklist_url": "https://ebird.org/checklist/S419173249",
       "location": "Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",
       "latitude": 40.6392421,
       "longitude": -73.8730258,
-      "observer": "E. Cano-Zaretsky"
+      "observer": "T Z"
     },
     {
       "species": "Northern Shrike",
@@ -8645,6 +8513,42 @@
       "observer": "Mick Dhar"
     },
     {
+      "species": "Northern Shrike",
+      "scientific_name": "Lanius borealis",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 23, 2026 08:35",
+      "checklist_url": "https://ebird.org/checklist/S419120989",
+      "location": "Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",
+      "latitude": 40.6392421,
+      "longitude": -73.8730258,
+      "observer": "PJ VAZ"
+    },
+    {
+      "species": "Northern Shrike",
+      "scientific_name": "Lanius borealis",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 23, 2026 08:22",
+      "checklist_url": "https://ebird.org/checklist/S419120971",
+      "location": "Shirley Chisholm SP (Pennsylvania Ave. Landfill), Kings, New York, United States",
+      "latitude": 40.6392421,
+      "longitude": -73.8730258,
+      "observer": "Richard  Davis"
+    },
+    {
+      "species": "Northern Shrike",
+      "scientific_name": "Lanius borealis",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 23, 2026 08:58",
+      "checklist_url": "https://ebird.org/checklist/S419105559",
+      "location": "Washington County Grasslands SF Area trail, Washington, New York, United States",
+      "latitude": 43.2425512,
+      "longitude": -73.5567627,
+      "observer": "Michael Fairley"
+    },
+    {
       "species": "Horned Lark",
       "scientific_name": "Eremophila alpestris",
       "count": "1",
@@ -8655,18 +8559,6 @@
       "latitude": 40.8086523,
       "longitude": -73.8328969,
       "observer": "Matt Winter"
-    },
-    {
-      "species": "Ruby-crowned Kinglet",
-      "scientific_name": "Corthylio calendula",
-      "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 10:04",
-      "checklist_url": "https://ebird.org/checklist/S420871148",
-      "location": "4484 Shelby Basin Rd, Medina US-NY 43.19454, -78.42668, Orleans, New York, United States",
-      "latitude": 43.194538,
-      "longitude": -78.426675,
-      "observer": "Julia Chojnacki"
     },
     {
       "species": "Ruby-crowned Kinglet",
@@ -8685,12 +8577,12 @@
       "scientific_name": "Corthylio calendula",
       "count": "1",
       "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 09:27",
-      "checklist_url": "https://ebird.org/checklist/S420853839",
-      "location": "5141\u20135151 Salt Works Rd, Medina US-NY 43.16265, -78.43588, Orleans, New York, United States",
-      "latitude": 43.162652,
-      "longitude": -78.435876,
-      "observer": "Christy Hibsch"
+      "date": "Dec 29, 2026 10:04",
+      "checklist_url": "https://ebird.org/checklist/S420871148",
+      "location": "4484 Shelby Basin Rd, Medina US-NY 43.19454, -78.42668, Orleans, New York, United States",
+      "latitude": 43.194538,
+      "longitude": -78.426675,
+      "observer": "Julia Chojnacki"
     },
     {
       "species": "Ruby-crowned Kinglet",
@@ -8703,6 +8595,18 @@
       "latitude": 43.162652,
       "longitude": -78.435876,
       "observer": "Julia Chojnacki"
+    },
+    {
+      "species": "Ruby-crowned Kinglet",
+      "scientific_name": "Corthylio calendula",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 29, 2026 09:27",
+      "checklist_url": "https://ebird.org/checklist/S420853839",
+      "location": "5141\u20135151 Salt Works Rd, Medina US-NY 43.16265, -78.43588, Orleans, New York, United States",
+      "latitude": 43.162652,
+      "longitude": -78.435876,
+      "observer": "Christy Hibsch"
     },
     {
       "species": "Ruby-crowned Kinglet",
@@ -8758,11 +8662,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:38",
-      "checklist_url": "https://ebird.org/checklist/S420924029",
+      "checklist_url": "https://ebird.org/checklist/S421021386",
       "location": "Oak Orchard WMA--Education Center, Genesee, New York, United States",
       "latitude": 43.1259336,
       "longitude": -78.3231404,
-      "observer": "Robert G. Buckert"
+      "observer": "Kim Snyder"
     },
     {
       "species": "Ruby-crowned Kinglet",
@@ -8770,11 +8674,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:38",
-      "checklist_url": "https://ebird.org/checklist/S421021386",
+      "checklist_url": "https://ebird.org/checklist/S420924029",
       "location": "Oak Orchard WMA--Education Center, Genesee, New York, United States",
       "latitude": 43.1259336,
       "longitude": -78.3231404,
-      "observer": "Kim Snyder"
+      "observer": "Robert G. Buckert"
     },
     {
       "species": "Ruby-crowned Kinglet",
@@ -9046,11 +8950,11 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 07:14",
-      "checklist_url": "https://ebird.org/checklist/S420206640",
+      "checklist_url": "https://ebird.org/checklist/S420530508",
       "location": "Pelham Bay Park--Landfill, Bronx, New York, United States",
       "latitude": 40.8575128,
       "longitude": -73.8161184,
-      "observer": "Alyssa Bueno"
+      "observer": "David Geiger"
     },
     {
       "species": "American Pipit",
@@ -9070,11 +8974,11 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 27, 2026 07:14",
-      "checklist_url": "https://ebird.org/checklist/S420530508",
+      "checklist_url": "https://ebird.org/checklist/S420206640",
       "location": "Pelham Bay Park--Landfill, Bronx, New York, United States",
       "latitude": 40.8575128,
       "longitude": -73.8161184,
-      "observer": "David Geiger"
+      "observer": "Alyssa Bueno"
     },
     {
       "species": "American Pipit",
@@ -9106,11 +9010,11 @@
       "count": "2",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:25",
-      "checklist_url": "https://ebird.org/checklist/S420291056",
+      "checklist_url": "https://ebird.org/checklist/S420293913",
       "location": "Van Cortlandt Park--Southwest Zone, Bronx, New York, United States",
       "latitude": 40.8941483,
       "longitude": -73.8929476,
-      "observer": "Samantha Cassetta"
+      "observer": "Jeff Gore"
     },
     {
       "species": "American Pipit",
@@ -9118,11 +9022,23 @@
       "count": "2",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:25",
-      "checklist_url": "https://ebird.org/checklist/S420293913",
+      "checklist_url": "https://ebird.org/checklist/S420291056",
       "location": "Van Cortlandt Park--Southwest Zone, Bronx, New York, United States",
       "latitude": 40.8941483,
       "longitude": -73.8929476,
-      "observer": "Jeff Gore"
+      "observer": "Samantha Cassetta"
+    },
+    {
+      "species": "Red Crossbill",
+      "scientific_name": "Loxia curvirostra",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 14:32",
+      "checklist_url": "https://ebird.org/checklist/S420502931",
+      "location": "Bosque Neimi (42.5046,-76.4236), Tompkins, New York, United States",
+      "latitude": 42.504641,
+      "longitude": -76.423567,
+      "observer": "Cullen Hanks"
     },
     {
       "species": "Red Crossbill",
@@ -9137,12 +9053,12 @@
       "observer": "Ash Ferlito"
     },
     {
-      "species": "Red Crossbill",
-      "scientific_name": "Loxia curvirostra",
+      "species": "Red Crossbill (Northeastern or type 12)",
+      "scientific_name": "Loxia curvirostra (type 12)",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 27, 2026 14:32",
-      "checklist_url": "https://ebird.org/checklist/S420502931",
+      "date": "Dec 26, 2026 14:30",
+      "checklist_url": "https://ebird.org/checklist/S420510238",
       "location": "Bosque Neimi (42.5046,-76.4236), Tompkins, New York, United States",
       "latitude": 42.504641,
       "longitude": -76.423567,
@@ -9159,18 +9075,6 @@
       "latitude": 42.504641,
       "longitude": -76.423567,
       "observer": "Jay McGowan"
-    },
-    {
-      "species": "Red Crossbill (Northeastern or type 12)",
-      "scientific_name": "Loxia curvirostra (type 12)",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 14:30",
-      "checklist_url": "https://ebird.org/checklist/S420510238",
-      "location": "Bosque Neimi (42.5046,-76.4236), Tompkins, New York, United States",
-      "latitude": 42.504641,
-      "longitude": -76.423567,
-      "observer": "Cullen Hanks"
     },
     {
       "species": "Red Crossbill",
@@ -9454,35 +9358,35 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 07:10",
+      "checklist_url": "https://ebird.org/checklist/S420398917",
+      "location": "Greig Farm, Red Hook (227 Pitcher Lane), Dutchess, New York, United States",
+      "latitude": 42.0285299,
+      "longitude": -73.8568263,
+      "observer": "Ryan MacLean"
+    },
+    {
+      "species": "Vesper Sparrow",
+      "scientific_name": "Pooecetes gramineus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 07:10",
+      "checklist_url": "https://ebird.org/checklist/S419971214",
+      "location": "Greig Farm, Red Hook (227 Pitcher Lane), Dutchess, New York, United States",
+      "latitude": 42.0285299,
+      "longitude": -73.8568263,
+      "observer": "MoMo Chang Pierce"
+    },
+    {
+      "species": "Vesper Sparrow",
+      "scientific_name": "Pooecetes gramineus",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 07:10",
       "checklist_url": "https://ebird.org/checklist/S419844875",
       "location": "Greig Farm, Red Hook (227 Pitcher Lane), Dutchess, New York, United States",
       "latitude": 42.0285299,
       "longitude": -73.8568263,
       "observer": "Chip Blake"
-    },
-    {
-      "species": "Vesper Sparrow",
-      "scientific_name": "Pooecetes gramineus",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 07:10",
-      "checklist_url": "https://ebird.org/checklist/S420085982",
-      "location": "Greig Farm, Red Hook (227 Pitcher Lane), Dutchess, New York, United States",
-      "latitude": 42.0285299,
-      "longitude": -73.8568263,
-      "observer": "Jonathan  Pierce"
-    },
-    {
-      "species": "Vesper Sparrow",
-      "scientific_name": "Pooecetes gramineus",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 07:10",
-      "checklist_url": "https://ebird.org/checklist/S419844878",
-      "location": "Greig Farm, Red Hook (227 Pitcher Lane), Dutchess, New York, United States",
-      "latitude": 42.0285299,
-      "longitude": -73.8568263,
-      "observer": "Susan Rogers"
     },
     {
       "species": "Vesper Sparrow",
@@ -9502,11 +9406,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 07:10",
-      "checklist_url": "https://ebird.org/checklist/S420398917",
+      "checklist_url": "https://ebird.org/checklist/S419844878",
       "location": "Greig Farm, Red Hook (227 Pitcher Lane), Dutchess, New York, United States",
       "latitude": 42.0285299,
       "longitude": -73.8568263,
-      "observer": "Ryan MacLean"
+      "observer": "Susan Rogers"
     },
     {
       "species": "Vesper Sparrow",
@@ -9514,11 +9418,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 07:10",
-      "checklist_url": "https://ebird.org/checklist/S419971214",
+      "checklist_url": "https://ebird.org/checklist/S420085982",
       "location": "Greig Farm, Red Hook (227 Pitcher Lane), Dutchess, New York, United States",
       "latitude": 42.0285299,
       "longitude": -73.8568263,
-      "observer": "MoMo Chang Pierce"
+      "observer": "Jonathan  Pierce"
     },
     {
       "species": "Savannah Sparrow",
@@ -9610,11 +9514,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 09:23",
-      "checklist_url": "https://ebird.org/checklist/S420330414",
+      "checklist_url": "https://ebird.org/checklist/S420218565",
       "location": "Hunts Point Riverside Park, Bronx, New York, United States",
       "latitude": 40.8178268,
       "longitude": -73.8814326,
-      "observer": "Edmundo ."
+      "observer": "\ud83e\udd89Richard Aracil\ud83e\udd85"
     },
     {
       "species": "Yellow-breasted Chat",
@@ -9622,11 +9526,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 09:23",
-      "checklist_url": "https://ebird.org/checklist/S420218565",
+      "checklist_url": "https://ebird.org/checklist/S420330414",
       "location": "Hunts Point Riverside Park, Bronx, New York, United States",
       "latitude": 40.8178268,
       "longitude": -73.8814326,
-      "observer": "\ud83e\udd89Richard Aracil\ud83e\udd85"
+      "observer": "Edmundo ."
     },
     {
       "species": "Yellow-headed Blackbird",
@@ -9958,11 +9862,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 10:11",
-      "checklist_url": "https://ebird.org/checklist/S420318305",
+      "checklist_url": "https://ebird.org/checklist/S420219407",
       "location": "Home, Onondaga, New York, United States",
       "latitude": 43.1502997,
       "longitude": -76.3703906,
-      "observer": "Renee Kittleman"
+      "observer": "Joseph Brin"
     },
     {
       "species": "Common Grackle",
@@ -9970,11 +9874,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 10:11",
-      "checklist_url": "https://ebird.org/checklist/S420219407",
+      "checklist_url": "https://ebird.org/checklist/S420318305",
       "location": "Home, Onondaga, New York, United States",
       "latitude": 43.1502997,
       "longitude": -76.3703906,
-      "observer": "Joseph Brin"
+      "observer": "Renee Kittleman"
     },
     {
       "species": "Common Grackle",
@@ -10186,23 +10090,23 @@
       "count": "1",
       "status": "UNCONFIRMED",
       "date": "Dec 29, 2026 10:04",
-      "checklist_url": "https://ebird.org/checklist/S420967521",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "chel sea"
-    },
-    {
-      "species": "Orange-crowned Warbler",
-      "scientific_name": "Leiothlypis celata",
-      "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 10:04",
       "checklist_url": "https://ebird.org/checklist/S420967520",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
       "observer": "MCHL ____"
+    },
+    {
+      "species": "Orange-crowned Warbler",
+      "scientific_name": "Leiothlypis celata",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 10:04",
+      "checklist_url": "https://ebird.org/checklist/S420967521",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "chel sea"
     },
     {
       "species": "Orange-crowned Warbler",
@@ -10294,11 +10198,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 08:44",
-      "checklist_url": "https://ebird.org/checklist/S420874347",
+      "checklist_url": "https://ebird.org/checklist/S420874349",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
-      "observer": "Christine Gu"
+      "observer": "Nick Dawson"
     },
     {
       "species": "Orange-crowned Warbler",
@@ -10306,11 +10210,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 08:44",
-      "checklist_url": "https://ebird.org/checklist/S420874349",
+      "checklist_url": "https://ebird.org/checklist/S420874347",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
-      "observer": "Nick Dawson"
+      "observer": "Christine Gu"
     },
     {
       "species": "Orange-crowned Warbler (Gray-headed)",
@@ -10378,11 +10282,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 15:35",
-      "checklist_url": "https://ebird.org/checklist/S420353078",
+      "checklist_url": "https://ebird.org/checklist/S420353077",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
-      "observer": "MCHL ____"
+      "observer": "chel sea"
     },
     {
       "species": "Orange-crowned Warbler",
@@ -10390,11 +10294,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 15:35",
-      "checklist_url": "https://ebird.org/checklist/S420353077",
+      "checklist_url": "https://ebird.org/checklist/S420353078",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
-      "observer": "chel sea"
+      "observer": "MCHL ____"
     },
     {
       "species": "Orange-crowned Warbler",
@@ -10474,6 +10378,18 @@
       "count": "2",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 07:16",
+      "checklist_url": "https://ebird.org/checklist/S420990373",
+      "location": "Crane Neck, Old Field, Suffolk, New York, United States",
+      "latitude": 40.966092,
+      "longitude": -73.150658,
+      "observer": "Pete Morris"
+    },
+    {
+      "species": "Orange-crowned Warbler",
+      "scientific_name": "Leiothlypis celata",
+      "count": "2",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 07:16",
       "checklist_url": "https://ebird.org/checklist/S420259101",
       "location": "Crane Neck, Old Field, Suffolk, New York, United States",
       "latitude": 40.966092,
@@ -10483,14 +10399,26 @@
     {
       "species": "Orange-crowned Warbler",
       "scientific_name": "Leiothlypis celata",
-      "count": "2",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 07:16",
-      "checklist_url": "https://ebird.org/checklist/S420990373",
-      "location": "Crane Neck, Old Field, Suffolk, New York, United States",
-      "latitude": 40.966092,
-      "longitude": -73.150658,
-      "observer": "Pete Morris"
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 13:00",
+      "checklist_url": "https://ebird.org/checklist/S420002705",
+      "location": "Governors Island (N.Y. County), New York, New York, United States",
+      "latitude": 40.6885372,
+      "longitude": -74.0189759,
+      "observer": "Preston Lust"
+    },
+    {
+      "species": "Orange-crowned Warbler",
+      "scientific_name": "Leiothlypis celata",
+      "count": "1",
+      "status": "UNCONFIRMED",
+      "date": "Dec 26, 2026 12:35",
+      "checklist_url": "https://ebird.org/checklist/S419945530",
+      "location": "Governors Island (N.Y. County), New York, New York, United States",
+      "latitude": 40.6885372,
+      "longitude": -74.0189759,
+      "observer": "Alan Drogin"
     },
     {
       "species": "Orange-crowned Warbler",
@@ -10527,6 +10455,30 @@
       "latitude": 41.1403084,
       "longitude": -72.2839192,
       "observer": "Hugh McGuinness"
+    },
+    {
+      "species": "Orange-crowned Warbler",
+      "scientific_name": "Leiothlypis celata",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:19",
+      "checklist_url": "https://ebird.org/checklist/S420338753",
+      "location": "Narrow River Rd., Orient, Suffolk, New York, United States",
+      "latitude": 41.1403084,
+      "longitude": -72.2839192,
+      "observer": "Peter Polshek"
+    },
+    {
+      "species": "Orange-crowned Warbler",
+      "scientific_name": "Leiothlypis celata",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 14:19",
+      "checklist_url": "https://ebird.org/checklist/S420177781",
+      "location": "Narrow River Rd., Orient, Suffolk, New York, United States",
+      "latitude": 41.1403084,
+      "longitude": -72.2839192,
+      "observer": "brian kane"
     },
     {
       "species": "Orange-crowned Warbler",
@@ -10700,7 +10652,7 @@
       "species": "MacGillivray's Warbler",
       "scientific_name": "Geothlypis tolmiei",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:20",
       "checklist_url": "https://ebird.org/checklist/S420986535",
       "location": "Floyd Bennett Field--Archery Rd., Kings, New York, United States",
@@ -10822,6 +10774,18 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 08:38",
+      "checklist_url": "https://ebird.org/checklist/S420338784",
+      "location": "Edwards Farm and Townsend Memorial Overlook, Suffolk, New York, United States",
+      "latitude": 41.1483566,
+      "longitude": -72.2544943,
+      "observer": "Peter Polshek"
+    },
+    {
+      "species": "Common Yellowthroat",
+      "scientific_name": "Geothlypis trichas",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 08:38",
       "checklist_url": "https://ebird.org/checklist/S420177819",
       "location": "Edwards Farm and Townsend Memorial Overlook, Suffolk, New York, United States",
       "latitude": 41.1483566,
@@ -10839,18 +10803,6 @@
       "latitude": 41.1483566,
       "longitude": -72.2544943,
       "observer": "Hugh McGuinness"
-    },
-    {
-      "species": "Common Yellowthroat",
-      "scientific_name": "Geothlypis trichas",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 08:38",
-      "checklist_url": "https://ebird.org/checklist/S420338784",
-      "location": "Edwards Farm and Townsend Memorial Overlook, Suffolk, New York, United States",
-      "latitude": 41.1483566,
-      "longitude": -72.2544943,
-      "observer": "Peter Polshek"
     },
     {
       "species": "Common Yellowthroat",
@@ -11086,11 +11038,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:02",
-      "checklist_url": "https://ebird.org/checklist/S419963881",
+      "checklist_url": "https://ebird.org/checklist/S419958444",
       "location": "Morningside Park, Manhattan, New York, New York, United States",
       "latitude": 40.8067376,
       "longitude": -73.9580993,
-      "observer": "B H"
+      "observer": "Jenna Otero"
     },
     {
       "species": "Black-throated Blue Warbler",
@@ -11098,11 +11050,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 14:02",
-      "checklist_url": "https://ebird.org/checklist/S419958444",
+      "checklist_url": "https://ebird.org/checklist/S419963881",
       "location": "Morningside Park, Manhattan, New York, New York, United States",
       "latitude": 40.8067376,
       "longitude": -73.9580993,
-      "observer": "Jenna Otero"
+      "observer": "B H"
     },
     {
       "species": "Black-throated Blue Warbler",
@@ -11242,6 +11194,18 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 13:04",
+      "checklist_url": "https://ebird.org/checklist/S420035820",
+      "location": "Glynwood Farm, Putnam, New York, United States",
+      "latitude": 41.4537568,
+      "longitude": -73.8674973,
+      "observer": "Steve Rappaport"
+    },
+    {
+      "species": "Palm Warbler",
+      "scientific_name": "Setophaga palmarum",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 26, 2026 13:04",
       "checklist_url": "https://ebird.org/checklist/S420066267",
       "location": "Glynwood Farm, Putnam, New York, United States",
       "latitude": 41.4537568,
@@ -11259,18 +11223,6 @@
       "latitude": 41.4537568,
       "longitude": -73.8674973,
       "observer": "Katherine Moon"
-    },
-    {
-      "species": "Palm Warbler",
-      "scientific_name": "Setophaga palmarum",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 26, 2026 13:04",
-      "checklist_url": "https://ebird.org/checklist/S420035820",
-      "location": "Glynwood Farm, Putnam, New York, United States",
-      "latitude": 41.4537568,
-      "longitude": -73.8674973,
-      "observer": "Steve Rappaport"
     },
     {
       "species": "Palm Warbler",
@@ -11326,11 +11278,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 08:27",
-      "checklist_url": "https://ebird.org/checklist/S419947935",
+      "checklist_url": "https://ebird.org/checklist/S419920176",
       "location": "Randalls Island, New York, New York, United States",
       "latitude": 40.7887808,
       "longitude": -73.9219681,
-      "observer": "Carine Mitchell"
+      "observer": "Kevin Sisco"
     },
     {
       "species": "Palm Warbler",
@@ -11338,11 +11290,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 26, 2026 08:27",
-      "checklist_url": "https://ebird.org/checklist/S419920176",
+      "checklist_url": "https://ebird.org/checklist/S419947935",
       "location": "Randalls Island, New York, New York, United States",
       "latitude": 40.7887808,
       "longitude": -73.9219681,
-      "observer": "Kevin Sisco"
+      "observer": "Carine Mitchell"
     },
     {
       "species": "Palm Warbler",
@@ -11362,11 +11314,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 24, 2026 16:35",
-      "checklist_url": "https://ebird.org/checklist/S419424541",
+      "checklist_url": "https://ebird.org/checklist/S419424433",
       "location": "58 Glenridge Lane, Rochester NY, Monroe, New York, United States",
       "latitude": 43.1901355,
       "longitude": -77.5343853,
-      "observer": "Susan Roberts"
+      "observer": "Kent Millham"
     },
     {
       "species": "Pine Warbler",
@@ -11374,11 +11326,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 24, 2026 16:35",
-      "checklist_url": "https://ebird.org/checklist/S419424433",
+      "checklist_url": "https://ebird.org/checklist/S419424541",
       "location": "58 Glenridge Lane, Rochester NY, Monroe, New York, United States",
       "latitude": 43.1901355,
       "longitude": -77.5343853,
-      "observer": "Kent Millham"
+      "observer": "Susan Roberts"
     },
     {
       "species": "Pine Warbler",
@@ -11554,18 +11506,6 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 11:37",
-      "checklist_url": "https://ebird.org/checklist/S420267430",
-      "location": "Wave Hill, Bronx, New York, United States",
-      "latitude": 40.8978678,
-      "longitude": -73.9124419,
-      "observer": "Alex B. Ewing"
-    },
-    {
-      "species": "Black-throated Gray Warbler",
-      "scientific_name": "Setophaga nigrescens",
-      "count": "1",
-      "status": "CONFIRMED",
-      "date": "Dec 27, 2026 11:37",
       "checklist_url": "https://ebird.org/checklist/S420264844",
       "location": "Wave Hill, Bronx, New York, United States",
       "latitude": 40.8978678,
@@ -11583,6 +11523,18 @@
       "latitude": 40.8978678,
       "longitude": -73.9124419,
       "observer": "Charlie Ewing"
+    },
+    {
+      "species": "Black-throated Gray Warbler",
+      "scientific_name": "Setophaga nigrescens",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 27, 2026 11:37",
+      "checklist_url": "https://ebird.org/checklist/S420267430",
+      "location": "Wave Hill, Bronx, New York, United States",
+      "latitude": 40.8978678,
+      "longitude": -73.9124419,
+      "observer": "Alex B. Ewing"
     },
     {
       "species": "Black-throated Gray Warbler",
@@ -11614,11 +11566,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 12:24",
-      "checklist_url": "https://ebird.org/checklist/S420336895",
+      "checklist_url": "https://ebird.org/checklist/S420308499",
       "location": "Brooklyn Botanic Garden, Kings, New York, United States",
       "latitude": 40.6680222,
       "longitude": -73.96367,
-      "observer": "Colin Rafferty"
+      "observer": "Marleny Rafferty"
     },
     {
       "species": "Wilson's Warbler",
@@ -11626,11 +11578,11 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 27, 2026 12:24",
-      "checklist_url": "https://ebird.org/checklist/S420308499",
+      "checklist_url": "https://ebird.org/checklist/S420336895",
       "location": "Brooklyn Botanic Garden, Kings, New York, United States",
       "latitude": 40.6680222,
       "longitude": -73.96367,
-      "observer": "Marleny Rafferty"
+      "observer": "Colin Rafferty"
     },
     {
       "species": "Wilson's Warbler",
@@ -11744,7 +11696,7 @@
       "species": "Painted Bunting",
       "scientific_name": "Passerina ciris",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 15:10",
       "checklist_url": "https://ebird.org/checklist/S420979193",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
@@ -11864,7 +11816,7 @@
       "species": "Painted Bunting",
       "scientific_name": "Passerina ciris",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:30",
       "checklist_url": "https://ebird.org/checklist/S421026441",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
@@ -11876,7 +11828,7 @@
       "species": "Painted Bunting",
       "scientific_name": "Passerina ciris",
       "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 12:20",
       "checklist_url": "https://ebird.org/checklist/S420929863",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
@@ -11912,25 +11864,25 @@
       "species": "Painted Bunting",
       "scientific_name": "Passerina ciris",
       "count": "1",
-      "status": "UNCONFIRMED",
-      "date": "Dec 29, 2026 11:30",
-      "checklist_url": "https://ebird.org/checklist/S421032355",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "David S-"
-    },
-    {
-      "species": "Painted Bunting",
-      "scientific_name": "Passerina ciris",
-      "count": "1",
-      "status": "UNCONFIRMED",
+      "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:30",
       "checklist_url": "https://ebird.org/checklist/S421059869",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
       "observer": "terry VP"
+    },
+    {
+      "species": "Painted Bunting",
+      "scientific_name": "Passerina ciris",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 11:30",
+      "checklist_url": "https://ebird.org/checklist/S421032355",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "David S-"
     },
     {
       "species": "Painted Bunting",
@@ -11962,6 +11914,18 @@
       "count": "1",
       "status": "CONFIRMED",
       "date": "Dec 29, 2026 11:10",
+      "checklist_url": "https://ebird.org/checklist/S420966269",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "Julius Marinov"
+    },
+    {
+      "species": "Painted Bunting",
+      "scientific_name": "Passerina ciris",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 11:10",
       "checklist_url": "https://ebird.org/checklist/S420899777",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
@@ -11973,24 +11937,60 @@
       "scientific_name": "Passerina ciris",
       "count": "1",
       "status": "CONFIRMED",
-      "date": "Dec 29, 2026 11:10",
-      "checklist_url": "https://ebird.org/checklist/S420966269",
-      "location": "Bush Terminal Piers Park, Kings, New York, United States",
-      "latitude": 40.6541609,
-      "longitude": -74.0204451,
-      "observer": "Julius Marinov"
-    },
-    {
-      "species": "Painted Bunting",
-      "scientific_name": "Passerina ciris",
-      "count": "1",
-      "status": "UNCONFIRMED",
       "date": "Dec 29, 2026 10:59",
       "checklist_url": "https://ebird.org/checklist/S421024489",
       "location": "Bush Terminal Piers Park, Kings, New York, United States",
       "latitude": 40.6541609,
       "longitude": -74.0204451,
       "observer": "Jennifer Kalb"
+    },
+    {
+      "species": "Painted Bunting",
+      "scientific_name": "Passerina ciris",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 10:54",
+      "checklist_url": "https://ebird.org/checklist/S421000571",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "jules w"
+    },
+    {
+      "species": "Painted Bunting",
+      "scientific_name": "Passerina ciris",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 10:04",
+      "checklist_url": "https://ebird.org/checklist/S420967521",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "chel sea"
+    },
+    {
+      "species": "Painted Bunting",
+      "scientific_name": "Passerina ciris",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 10:04",
+      "checklist_url": "https://ebird.org/checklist/S420967520",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "MCHL ____"
+    },
+    {
+      "species": "Painted Bunting",
+      "scientific_name": "Passerina ciris",
+      "count": "1",
+      "status": "CONFIRMED",
+      "date": "Dec 29, 2026 09:35",
+      "checklist_url": "https://ebird.org/checklist/S420868462",
+      "location": "Bush Terminal Piers Park, Kings, New York, United States",
+      "latitude": 40.6541609,
+      "longitude": -74.0204451,
+      "observer": "Sakura Akiyama"
     },
     {
       "species": "Dickcissel",
